@@ -1,0 +1,46 @@
+# NexoraSpace
+
+> Technology Partner for Business Growth. NexoraSpace is an Indonesian digital solutions studio providing end-to-end IT services—from high-converting websites and technical SEO/GEO optimization to custom information systems, web applications, process automation, and IT problem solving.
+
+## Core Identity
+
+- **Brand:** NexoraSpace (NexoraSpace Digital Solutions Studio)
+- **Positioning:** Your Technology Partner for Business Growth
+- **Primary Tagline:** Solusi Digital untuk Bisnis yang Terus Berkembang
+- **Philosophy:** Beyond Digital Space (Nexus · Space · Forward)
+- **Primary Audience:** UMKM / SMEs, entrepreneurs, and growing businesses across Indonesia
+- **Operations Base:** Bandung, West Java, Indonesia (serving clients nationwide)
+
+## Official Contact Channels
+
+- **WhatsApp:** +62 811-2340-504 (`https://wa.me/628112340504`)
+- **Email:** admin.nexoraspace@gmail.com
+- **Consultation Page:** /contact/
+
+## Core Services
+
+- [Website Development](/services/website-development/): Corporate websites, high-converting landing pages, catalogs, e-commerce, and legacy builder migrations built on Next.js.
+- [Information System Development](/services/information-system/): Integrated inventory management, 2D warehouse stack mapping, QR stock opname, Point of Sale (POS), administration portals, and reporting dashboards.
+- [Custom Software Development](/services/custom-software/): Bespoke web applications, interactive calculators & 3D WebGL viewers, REST API integrations, automated PDF generators, and RAG AI workflows.
+- [SEO, GEO & Digital Optimization](/services/seo-geo-optimization/): Technical SEO audits, crawl error remediation, Core Web Vitals tuning, JSON-LD structured data, and Generative Engine Optimization (GEO / llms.txt).
+- [IT Consulting & Digital Transformation](/services/it-consulting/): Tech stack advisory, business process automation, CRM/WhatsApp routing, and digitalization roadmaps.
+- [IT Problem Solving & Maintenance](/services/it-support/): End-to-end bug fixing, Docker/server deployment cleanup, Cloudflare/DNS/SSL troubleshooting, and ongoing system maintenance.
+
+## Verified Portfolio Highlights
+
+- **SIGAP BULOG** ([Portfolio](/portfolio/)): Integrated warehouse inventory & stock opname web system featuring a 2D 4x3 stack matrix, mobile QR scanning, FIFO shelf-life monitoring, RBAC, audit logs, and automated BASO report generation.
+- **Batari Energy Platform** ([Portfolio](/portfolio/)): Tri-funnel solar energy platform with native 24-hour energy savings simulator, NASA POWER satellite API integration, automated PDF proposals, RAG AI chatbot, bilingual ID/EN, and Technical SEO.
+- **HandTech Indonesia** ([Portfolio](/portfolio/)): Custom 3D printing estimator with an interactive Three.js WebGL STL viewer, magic-byte upload security, Strapi v5 CMS, and 3-tier Docker architecture.
+- **Convexo Apparel** ([Portfolio](/portfolio/)): Full migration from legacy builder to Next.js + Strapi v5 monorepo with 301 redirect mapping, 7 SEO service landing pages, and a 27-product catalog.
+- **AMI Scientific SEO Audit** ([Portfolio](/portfolio/)): Large-scale technical SEO audit across a 10,000+ SKU Shopify catalog analyzing 26 Ahrefs datasets to produce a prioritized 3-tier remediation roadmap.
+
+## SaaS Product Roadmap (Secondary Offering)
+
+- **NexoraStock** (In Development): Lightweight inventory & QR stock opname module for SMEs.
+- **NexoraPOS** (Coming Soon): Web-based point of sale synced with stock & daily reporting.
+- **NexoraOps** (In Development): Workspace for proposals, project tracking, and client administration.
+- **NexoraFlow** (Coming Soon): Automated workflow connector linking web leads, WhatsApp alerts, and reports.
+
+## Full Context
+
+- [Detailed Capabilities & Documentation](/llms-full.txt)

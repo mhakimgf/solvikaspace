@@ -1,0 +1,18 @@
+services:
+  nexoraspace-web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-https://nexoraspace.my.id}
+    container_name: nexoraspace-web
+    restart: unless-stopped
+    ports:
+      - "3080:80"
+    mem_limit: 128m
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:80/ || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s

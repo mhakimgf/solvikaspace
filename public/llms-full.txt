@@ -1,0 +1,65 @@
+# NexoraSpace — Complete Service, Portfolio & Technical Reference
+
+> NexoraSpace ("Solusi Digital untuk Bisnis yang Terus Berkembang" / "Your Technology Partner for Business Growth") is a Digital Solutions Studio serving SMEs (UMKM), entrepreneurs, and growing enterprises across Indonesia.
+
+## 1. Mission & Problem-Solving Approach
+
+NexoraSpace bridges the gap between business operations and modern technology. Rather than acting only as a template vendor, NexoraSpace diagnoses root operational or technical issues and delivers complete, maintainable solutions—from front-facing websites and search visibility (SEO & GEO) to internal information systems and server infrastructure.
+
+### Workflow: Discover → Plan → Develop → Deliver
+1. **Discover:** Understand business challenges, operational workflows, current bottlenecks, and goals.
+2. **Plan:** Define technical architecture, feature scope, UI/UX blueprint, timeline, and transparent deliverables.
+3. **Develop:** Build clean interfaces, engineer reliable backend/frontend code, implement SEO/GEO metadata, and test thoroughly.
+4. **Deliver:** Deploy to production (cloud, VPS, or Dockerized servers), hand over documentation, onboard staff, and provide agreed maintenance support.
+
+## 2. Detailed Service Catalog
+
+### 2.1 Website Development (/services/website-development/)
+- **Scope:** Company profile websites, high-converting campaign landing pages, product catalogs, e-commerce sites, and platform migrations (e.g., Wix/legacy builders to Next.js).
+- **Technical Standards:** Mobile-first responsive design, Next.js static or hybrid rendering, Core Web Vitals optimization, WhatsApp parameter attribution, headless CMS integration (Strapi).
+
+### 2.2 Information System Development (/services/information-system/)
+- **Scope:** Warehouse & inventory management, stock opname systems, Point of Sale (POS), administration portals, and executive reporting dashboards.
+- **Technical Standards:** PostgreSQL + Prisma ORM relational schemas, Role-Based Access Control (RBAC), immutable transaction audit trails, mobile camera QR/barcode scanning, automated PDF/Excel reporting.
+
+### 2.3 Custom Software Development (/services/custom-software/)
+- **Scope:** Bespoke web applications, interactive technical calculators/simulators, 3D WebGL viewers (Three.js), third-party API integrations, and RAG-based AI assistants.
+- **Technical Standards:** TypeScript strict codebases, REST/JSON APIs, input validation & rate limiting, automated PDF document generation, Docker-ready packaging.
+
+### 2.4 SEO, GEO & Digital Optimization (/services/seo-geo-optimization/)
+- **Scope:** Technical SEO audits, crawl error & 404 remediation, redirect chain cleanup, Core Web Vitals speed tuning, JSON-LD structured data, and Generative Engine Optimization (GEO).
+- **GEO Standards:** Machine-readable `llms.txt` and `llms-full.txt`, AI-crawler-friendly `robots.txt` (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended), semantic HTML5, FAQPage & Service schema markup.
+
+### 2.5 IT Consulting & Digital Transformation (/services/it-consulting/)
+- **Scope:** Technology stack selection, business process automation, webhook/CRM/WhatsApp integration, and phased SME/corporate digitalization roadmaps.
+
+### 2.6 IT Problem Solving & Maintenance (/services/it-support/)
+- **Scope:** Root-cause debugging for broken websites or apps, failed production builds, database cleanup, Docker/Docker Compose packaging, Cloudflare Tunnel/DNS/SSL configuration, and ongoing maintenance.
+
+## 3. Verified Portfolio Case Studies
+
+1. **SIGAP BULOG (Information System):**
+   - Digitized warehouse operations with an interactive 2D 4x3 stack matrix (Blocks A, B, C), mobile QR delivery-order scanning, FIFO dispatch recommendations, >180-day shelf-life alerts, digital stock opname, 3-role RBAC, audit trails, and automated BASO report generation.
+   - Stack: Next.js, React 19, Tailwind CSS v4, Prisma ORM, PostgreSQL, html5-qrcode.
+
+2. **Batari Energy Platform (Website Development & Custom Software):**
+   - Engineered a Tri-Funnel architecture (General, Residential, Industrial) with funnel-aware WhatsApp routing, native 24-hour solar savings simulation integrated with NASA POWER satellite API, automated PDF proposal generator, BataBot RAG AI consultant, bilingual ID/EN support, and Technical SEO fixes.
+   - Stack: Next.js 15, React 19, Tailwind CSS v4, Strapi CMS, Prisma, jsPDF.
+
+3. **HandTech Indonesia (Custom Software):**
+   - Delivered a 3D printing FDM estimation platform featuring a Three.js WebGL STL 3D viewer (360-degree orbit, wireframe, real WxLxH dimension calculation), magic-byte upload security & rate limiting, educational article catalog with local fallback, and a 3-tier Docker stack.
+   - Stack: Next.js 15, Three.js, Strapi v5, PostgreSQL 16, Docker, Tailwind CSS.
+
+4. **Convexo Apparel (Website Development & SEO):**
+   - Executed full migration from Wix to Next.js + Strapi v5 monorepo with 301 redirect mapping, 7 SEO service landing pages, a 27-product catalog, and Google Ads + WhatsApp CRM routing.
+   - Stack: Next.js 15, TypeScript, Strapi v5, PostgreSQL 16, Nginx, Docker.
+
+5. **AMI Scientific SEO Audit (SEO & GEO / IT Consulting):**
+   - Audited a 10,000+ SKU Shopify e-commerce catalog across 26 Ahrefs datasets, identifying 8,690 orphan pages, 12,590 redirect links, 3,929 oversized title tags, and TTFB bottlenecks into a 3-priority remediation roadmap.
+
+## 4. Contact & Consultation
+
+- **WhatsApp:** 0811-2340-504 (+62 811-2340-504) — https://wa.me/628112340504
+- **Email:** admin.nexoraspace@gmail.com
+- **Language Support:** Bahasa Indonesia & English
+- **Location:** Bandung, West Java, Indonesia
