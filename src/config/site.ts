@@ -5,7 +5,7 @@ export const siteConfig = {
   taglineEn: "Your Technology Partner for Business Growth.",
   taglineId: "Solusi Digital untuk Bisnis yang Terus Berkembang.",
   brandConcept: "Beyond Digital Space",
-  finalMessage: "SolvikaSpace — Connecting Business with Better Technology.",
+  finalMessage: "SolvikaSpace | Connecting Business with Better Technology.",
   contact: {
     whatsappNumber: "628112340504",
     whatsappDisplay: "0811-2340-504",

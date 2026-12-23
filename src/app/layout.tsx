@@ -28,7 +28,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "SolvikaSpace — Solusi Digital & Partner Teknologi Bisnis",
+    default: "SolvikaSpace | Solusi Digital & Partner Teknologi Bisnis",
     template: "%s | SolvikaSpace",
   },
   description:
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     alternateLocale: ["en_US"],
     url: siteConfig.url,
     siteName: siteConfig.name,
-    title: "SolvikaSpace — Solusi Digital untuk Bisnis yang Terus Berkembang",
+    title: "SolvikaSpace | Solusi Digital untuk Bisnis yang Terus Berkembang",
     description:
       "Partner teknologi untuk website, sistem informasi, custom software, optimasi SEO & GEO, dan otomatisasi operasional bisnis di Indonesia.",
     images: [
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "SolvikaSpace — Solusi Digital untuk Bisnis yang Terus Berkembang",
+    title: "SolvikaSpace | Solusi Digital untuk Bisnis yang Terus Berkembang",
     description:
       "Website Development, Information Systems, Custom Software, SEO & GEO Optimization, dan IT Problem Solving hingga tuntas.",
     images: ["/og-solvikaspace.svg"],

@@ -18,7 +18,7 @@ export function ServicesIndexClient() {
       ? {
           eyebrow: "KATALOG LAYANAN IT",
           headline: "Solusi Digital Menyeluruh dari Hulu ke Hilir.",
-          lead: "Dari membangun website cepat, merapikan SEO dan visibilitas AI (GEO), hingga sistem informasi dan pemeliharaan infrastruktur—kami menangani kebutuhan IT bisnis hingga tuntas.",
+          lead: "Dari membangun website cepat, merapikan SEO dan visibilitas AI (GEO), hingga sistem informasi dan pemeliharaan infrastruktur, kami menangani kebutuhan IT bisnis hingga tuntas.",
           matrixTitle: "Bagaimana Kami Menyelesaikan Masalah Anda",
           matrixRows: [
             {
@@ -54,7 +54,7 @@ export function ServicesIndexClient() {
       : {
           eyebrow: "IT SERVICE CATALOG",
           headline: "Complete End-to-End Digital Solutions.",
-          lead: "From high-converting websites and modern search visibility (SEO & GEO) to custom information systems and infrastructure troubleshooting—we solve IT challenges completely.",
+          lead: "From high-converting websites and modern search visibility (SEO & GEO) to custom information systems and infrastructure troubleshooting, we solve IT challenges completely.",
           matrixTitle: "Problem-to-Solution Guide",
           matrixRows: [
             {

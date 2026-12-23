@@ -22,8 +22,8 @@ export const homepageFaqs: FaqItem[] = [
       en: "Are SolvikaSpace services suitable for SMEs as well as growing companies?",
     },
     answer: {
-      id: "Ya. Solusi kami disesuaikan dengan tahap dan anggaran bisnis—mulai dari UMKM yang membutuhkan landing page cepat dan optimasi Google/AI, hingga perusahaan yang memerlukan sistem informasi multi-peran dan integrasi API.",
-      en: "Yes. Our solutions scale to your business stage—from SMEs needing a fast landing page and Google/AI discoverability to established companies requiring multi-role information systems and API integrations.",
+      id: "Ya. Solusi kami disesuaikan dengan tahap dan anggaran bisnis, mulai dari UMKM yang membutuhkan landing page cepat dan optimasi Google/AI, hingga perusahaan yang memerlukan sistem informasi multi-peran dan integrasi API.",
+      en: "Yes. Our solutions scale to your business stage, from SMEs needing a fast landing page and Google/AI discoverability to established companies requiring multi-role information systems and API integrations.",
     },
   },
   {

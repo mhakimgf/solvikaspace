@@ -21,7 +21,7 @@ function createCircleSpriteTexture(): THREE.CanvasTexture | null {
   const half = size / 2;
   const grad = ctx.createRadialGradient(half, half, 2, half, half, half - 2);
   grad.addColorStop(0, "rgba(255, 255, 255, 1)");
-  grad.addColorStop(0.55, "rgba(255, 255, 255, 0.9)");
+  grad.addColorStop(0.55, "rgba(255, 255, 255, 0.92)");
   grad.addColorStop(1, "rgba(255, 255, 255, 0)");
 
   ctx.fillStyle = grad;
@@ -35,21 +35,20 @@ function createCircleSpriteTexture(): THREE.CanvasTexture | null {
 }
 
 function createModularBracketGeometry(): THREE.ExtrudeGeometry {
-  // L-shaped architectural prism inspired by the faceted glass reference
   const shape = new THREE.Shape();
   shape.moveTo(0, 0);
-  shape.lineTo(1.25, 0);
-  shape.lineTo(1.25, 0.34);
-  shape.lineTo(0.34, 0.34);
-  shape.lineTo(0.34, 1.25);
-  shape.lineTo(0, 1.25);
+  shape.lineTo(1.28, 0);
+  shape.lineTo(1.28, 0.35);
+  shape.lineTo(0.35, 0.35);
+  shape.lineTo(0.35, 1.28);
+  shape.lineTo(0, 1.28);
   shape.closePath();
 
   const geom = new THREE.ExtrudeGeometry(shape, {
-    depth: 0.32,
+    depth: 0.34,
     bevelEnabled: true,
-    bevelThickness: 0.035,
-    bevelSize: 0.03,
+    bevelThickness: 0.04,
+    bevelSize: 0.032,
     bevelSegments: 2,
   });
   geom.center();
@@ -95,8 +94,8 @@ export function DigitalNexusCanvas({
     };
 
     try {
-      const width = Math.max(container.clientWidth, 280);
-      const height = Math.max(container.clientHeight, 260);
+      const width = Math.max(container.clientWidth, 300);
+      const height = Math.max(container.clientHeight, 300);
 
       renderer = new THREE.WebGLRenderer({
         antialias: true,
@@ -107,7 +106,7 @@ export function DigitalNexusCanvas({
       renderer.setSize(width, height);
       renderer.setClearColor(0x000000, 0);
       renderer.toneMapping = THREE.ACESFilmicToneMapping;
-      renderer.toneMappingExposure = 1.1;
+      renderer.toneMappingExposure = 1.12;
 
       const canvas = renderer.domElement;
       canvas.style.width = "100%";
@@ -118,40 +117,38 @@ export function DigitalNexusCanvas({
 
       const scene = new THREE.Scene();
       const camera = new THREE.PerspectiveCamera(40, width / height, 0.1, 50);
-      camera.position.set(0, 0.15, 6.2);
+      camera.position.set(0, 0.1, 5.0);
 
-      // Clean studio lighting for crisp translucent Clarity Blue prisms
-      const ambientLight = new THREE.AmbientLight(0xe0f2fe, 1.35);
+      const ambientLight = new THREE.AmbientLight(0xe0f2fe, 1.4);
       scene.add(ambientLight);
 
-      const keyLight = new THREE.DirectionalLight(0xffffff, 2.2);
+      const keyLight = new THREE.DirectionalLight(0xffffff, 2.3);
       keyLight.position.set(4, 5, 6);
       scene.add(keyLight);
 
-      const rimLight = new THREE.DirectionalLight(0x60a5fa, 1.8);
+      const rimLight = new THREE.DirectionalLight(0x60a5fa, 1.9);
       rimLight.position.set(-5, -3, 4);
       scene.add(rimLight);
 
-      const backLight = new THREE.PointLight(0x2563eb, 2.5, 16);
+      const backLight = new THREE.PointLight(0x2563eb, 2.6, 16);
       backLight.position.set(0, 2, -4);
       scene.add(backLight);
 
-      // Root interactive rig
       const rootGroup = new THREE.Group();
       scene.add(rootGroup);
 
-      // 1. Dotted Spherical Wireframe (Latitude + Longitude rings)
+      // 1. Dotted Spherical Wireframe
       const dotSprite = createCircleSpriteTexture();
       if (dotSprite) register(dotSprite);
 
       const spherePositions: number[] = [];
-      const sphereRadius = 1.32;
-      const latRings = 13;
+      const sphereRadius = 1.38;
+      const latRings = 15;
       for (let i = 1; i < latRings; i++) {
         const phi = (i / latRings) * Math.PI;
         const ringR = Math.sin(phi) * sphereRadius;
         const y = Math.cos(phi) * sphereRadius;
-        const dotsInRing = Math.max(12, Math.round(ringR * 28));
+        const dotsInRing = Math.max(14, Math.round(ringR * 32));
         for (let j = 0; j < dotsInRing; j++) {
           const theta = (j / dotsInRing) * Math.PI * 2;
           spherePositions.push(
@@ -169,26 +166,26 @@ export function DigitalNexusCanvas({
       );
       const sphereMat = register(
         new THREE.PointsMaterial({
-          color: 0x60a5fa,
-          size: 0.055,
+          color: 0x3b82f6,
+          size: 0.06,
           map: dotSprite,
           transparent: true,
-          opacity: 0.78,
+          opacity: 0.82,
           depthWrite: false,
         })
       );
       const spherePoints = new THREE.Points(sphereGeom, sphereMat);
       rootGroup.add(spherePoints);
 
-      // 2. Central Nexus Core (Deep Blue Octahedron + Inner Halo)
-      const coreGeom = register(new THREE.OctahedronGeometry(0.32, 0));
+      // 2. Central Faceted Crystal Core
+      const coreGeom = register(new THREE.OctahedronGeometry(0.34, 0));
       const coreMat = register(
         new THREE.MeshStandardMaterial({
           color: 0x172554,
           emissive: 0x1d4ed8,
-          emissiveIntensity: 0.45,
-          metalness: 0.35,
-          roughness: 0.2,
+          emissiveIntensity: 0.5,
+          metalness: 0.4,
+          roughness: 0.18,
         })
       );
       const coreMesh = new THREE.Mesh(coreGeom, coreMat);
@@ -199,38 +196,37 @@ export function DigitalNexusCanvas({
         new THREE.LineBasicMaterial({
           color: 0x93c5fd,
           transparent: true,
-          opacity: 0.8,
+          opacity: 0.85,
         })
       );
       coreMesh.add(new THREE.LineSegments(coreWireGeom, coreWireMat));
 
-      // 3. Tilted 3D Orbital Paths (solid & dashed) + Orbiting Nodes
+      // 3. Tilted 3D Orbital Paths + Orbiting Nodes
       const orbitSpecs = [
-        { rx: 1.98, ry: 1.48, rotX: 1.12, rotY: 0.38, rotZ: -0.32, dashed: false, speed: 0.48, color: 0x2563eb },
-        { rx: 2.08, ry: 1.56, rotX: -0.95, rotY: 0.52, rotZ: 0.48, dashed: true, speed: -0.36, color: 0x60a5fa },
-        { rx: 1.78, ry: 1.72, rotX: 0.42, rotY: -1.08, rotZ: 0.25, dashed: false, speed: 0.32, color: 0x1d4ed8 },
+        { rx: 2.04, ry: 1.5, rotX: 1.12, rotY: 0.38, rotZ: -0.32, dashed: false, speed: 0.48, color: 0x2563eb },
+        { rx: 2.14, ry: 1.58, rotX: -0.95, rotY: 0.52, rotZ: 0.48, dashed: true, speed: -0.36, color: 0x60a5fa },
+        { rx: 1.84, ry: 1.76, rotX: 0.42, rotY: -1.08, rotZ: 0.25, dashed: false, speed: 0.34, color: 0x1d4ed8 },
       ];
 
-      const nodeGeom = register(new THREE.SphereGeometry(0.062, 16, 16));
+      const nodeGeom = register(new THREE.SphereGeometry(0.068, 16, 16));
       const nodeMatPrimary = register(
         new THREE.MeshStandardMaterial({
           color: 0x2563eb,
           emissive: 0x3b82f6,
-          emissiveIntensity: 0.55,
-          roughness: 0.2,
+          emissiveIntensity: 0.65,
+          roughness: 0.18,
         })
       );
       const nodeMatLight = register(
         new THREE.MeshStandardMaterial({
           color: 0x93c5fd,
           emissive: 0x60a5fa,
-          emissiveIntensity: 0.5,
+          emissiveIntensity: 0.55,
           roughness: 0.2,
         })
       );
 
       const orbitTrackers: Array<{
-        group: THREE.Group;
         nodeA: THREE.Mesh;
         nodeB: THREE.Mesh;
         rx: number;
@@ -247,7 +243,7 @@ export function DigitalNexusCanvas({
         const lineGeom = register(new THREE.BufferGeometry().setFromPoints(pts));
         let line: THREE.Line;
         if (spec.dashed) {
-          const dashedMat = register(
+          const lineMat = register(
             new THREE.LineDashedMaterial({
               color: spec.color,
               dashSize: 0.14,
@@ -256,17 +252,17 @@ export function DigitalNexusCanvas({
               opacity: 0.78,
             })
           );
-          line = new THREE.Line(lineGeom, dashedMat);
+          line = new THREE.Line(lineGeom, lineMat);
           line.computeLineDistances();
         } else {
-          const solidMat = register(
+          const lineMat = register(
             new THREE.LineBasicMaterial({
               color: spec.color,
               transparent: true,
-              opacity: 0.72,
+              opacity: 0.74,
             })
           );
-          line = new THREE.Line(lineGeom, solidMat);
+          line = new THREE.Line(lineGeom, lineMat);
         }
         orbitGroup.add(line);
 
@@ -282,7 +278,6 @@ export function DigitalNexusCanvas({
 
         rootGroup.add(orbitGroup);
         orbitTrackers.push({
-          group: orbitGroup,
           nodeA,
           nodeB,
           rx: spec.rx,
@@ -298,58 +293,58 @@ export function DigitalNexusCanvas({
 
       const glassMatTop = register(
         new THREE.MeshPhysicalMaterial({
-          color: 0x3b82f6,
+          color: 0x2563eb,
           emissive: 0x1d4ed8,
+          emissiveIntensity: 0.14,
+          roughness: 0.12,
+          metalness: 0.1,
+          clearcoat: 1,
+          clearcoatRoughness: 0.08,
+          transparent: true,
+          opacity: 0.5,
+          side: THREE.DoubleSide,
+        })
+      );
+      const glassMatBottom = register(
+        new THREE.MeshPhysicalMaterial({
+          color: 0x3b82f6,
+          emissive: 0x2563eb,
           emissiveIntensity: 0.12,
           roughness: 0.14,
           metalness: 0.08,
           clearcoat: 1,
           clearcoatRoughness: 0.1,
           transparent: true,
-          opacity: 0.44,
-          side: THREE.DoubleSide,
-        })
-      );
-      const glassMatBottom = register(
-        new THREE.MeshPhysicalMaterial({
-          color: 0x60a5fa,
-          emissive: 0x2563eb,
-          emissiveIntensity: 0.1,
-          roughness: 0.16,
-          metalness: 0.08,
-          clearcoat: 1,
-          clearcoatRoughness: 0.12,
-          transparent: true,
-          opacity: 0.4,
+          opacity: 0.46,
           side: THREE.DoubleSide,
         })
       );
       const edgeMat = register(
         new THREE.LineBasicMaterial({
-          color: 0x2563eb,
+          color: 0x1d4ed8,
           transparent: true,
-          opacity: 0.85,
+          opacity: 0.88,
         })
       );
 
       const bracketTop = new THREE.Mesh(bracketGeom, glassMatTop);
       bracketTop.add(new THREE.LineSegments(bracketEdgesGeom, edgeMat));
-      bracketTop.position.set(1.02, 0.86, 0.46);
+      bracketTop.position.set(1.04, 0.88, 0.48);
       bracketTop.rotation.set(-0.22, -0.35, -Math.PI * 0.5);
       rootGroup.add(bracketTop);
 
       const bracketBottom = new THREE.Mesh(bracketGeom, glassMatBottom);
       bracketBottom.add(new THREE.LineSegments(bracketEdgesGeom, edgeMat));
-      bracketBottom.position.set(-1.02, -0.86, -0.36);
+      bracketBottom.position.set(-1.04, -0.88, -0.38);
       bracketBottom.rotation.set(0.24, 0.35, Math.PI * 0.5);
       rootGroup.add(bracketBottom);
 
-      // Interactive drag-to-orbit + subtle cursor parallax
+      // Interactive drag-to-orbit + subtle pointer parallax
       let isDragging = false;
       let prevX = 0;
       let prevY = 0;
       let targetRotY = -0.25;
-      let targetRotX = 0.12;
+      let targetRotX = 0.14;
       let currentRotY = targetRotY;
       let currentRotX = targetRotX;
       let pointerParallaxX = 0;
@@ -365,8 +360,8 @@ export function DigitalNexusCanvas({
       const handlePointerMove = (e: PointerEvent) => {
         const rect = canvas.getBoundingClientRect();
         if (rect.width > 0 && rect.height > 0) {
-          pointerParallaxX = ((e.clientX - rect.left) / rect.width - 0.5) * 0.32;
-          pointerParallaxY = ((e.clientY - rect.top) / rect.height - 0.5) * 0.22;
+          pointerParallaxX = ((e.clientX - rect.left) / rect.width - 0.5) * 0.28;
+          pointerParallaxY = ((e.clientY - rect.top) / rect.height - 0.5) * 0.2;
         }
         if (!isDragging) return;
         const dx = e.clientX - prevX;
@@ -387,20 +382,18 @@ export function DigitalNexusCanvas({
       window.addEventListener("pointermove", handlePointerMove);
       window.addEventListener("pointerup", handlePointerUp);
 
-      // Resize observer for responsive crispness
       const resizeObserver = new ResizeObserver((entries) => {
         if (!renderer || isDisposed) return;
         const entry = entries[0];
         if (!entry) return;
-        const w = Math.max(entry.contentRect.width, 240);
-        const h = Math.max(entry.contentRect.height, 240);
+        const w = Math.max(entry.contentRect.width, 260);
+        const h = Math.max(entry.contentRect.height, 260);
         camera.aspect = w / h;
         camera.updateProjectionMatrix();
         renderer.setSize(w, h);
       });
       resizeObserver.observe(container);
 
-      // Offscreen / hidden tab pause
       const intersectionObserver = new IntersectionObserver(
         (entries) => {
           isVisible = entries[0]?.isIntersecting ?? true;
@@ -434,8 +427,8 @@ export function DigitalNexusCanvas({
           spherePoints.rotation.y = -elapsed * 0.08;
 
           const floatOffset = Math.sin(elapsed * 1.4) * 0.06;
-          bracketTop.position.y = 0.86 + floatOffset;
-          bracketBottom.position.y = -0.86 - floatOffset;
+          bracketTop.position.y = 0.88 + floatOffset;
+          bracketBottom.position.y = -0.88 - floatOffset;
         }
 
         orbitTrackers.forEach((tracker) => {
@@ -454,7 +447,6 @@ export function DigitalNexusCanvas({
         });
       };
 
-      // Render initial frame immediately & signal ready
       updateScene(0, 0);
       renderer.render(scene, camera);
       if (!readyFired) {

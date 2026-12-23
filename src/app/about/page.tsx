@@ -5,7 +5,7 @@ import { JsonLd, buildBreadcrumbJsonLd } from "@/components/seo/JsonLd";
 export const metadata: Metadata = {
   title: "Tentang SolvikaSpace",
   description:
-    "Mengenal SolvikaSpace Digital Solutions Studio — filosofi Beyond Digital Space (Nexus, Space, Forward) dan komitmen menyelesaikan masalah IT bisnis hingga tuntas.",
+    "Mengenal SolvikaSpace Digital Solutions Studio, filosofi Beyond Digital Space (Nexus, Space, Forward), dan komitmen menyelesaikan masalah IT bisnis hingga tuntas.",
   alternates: {
     canonical: "/about/",
   },

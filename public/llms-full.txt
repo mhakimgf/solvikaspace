@@ -1,10 +1,10 @@
-# SolvikaSpace — Complete Service, Portfolio & Technical Reference
+# SolvikaSpace: Complete Service, Portfolio & Technical Reference
 
 > SolvikaSpace ("Solusi Digital untuk Bisnis yang Terus Berkembang" / "Your Technology Partner for Business Growth") is a Digital Solutions Studio serving SMEs (UMKM), entrepreneurs, and growing enterprises across Indonesia.
 
 ## 1. Mission & Problem-Solving Approach
 
-SolvikaSpace bridges the gap between business operations and modern technology. Rather than acting only as a template vendor, SolvikaSpace diagnoses root operational or technical issues and delivers complete, maintainable solutions—from front-facing websites and search visibility (SEO & GEO) to internal information systems and server infrastructure.
+SolvikaSpace bridges the gap between business operations and modern technology. Rather than acting only as a template vendor, SolvikaSpace diagnoses root operational or technical issues and delivers complete, maintainable solutions across front-facing websites, search visibility (SEO & GEO), internal information systems, and server infrastructure.
 
 ### Workflow: Discover → Plan → Develop → Deliver
 1. **Discover:** Understand business challenges, operational workflows, current bottlenecks, and goals.
@@ -59,7 +59,7 @@ SolvikaSpace bridges the gap between business operations and modern technology. 
 
 ## 4. Contact & Consultation
 
-- **WhatsApp:** 0811-2340-504 (+62 811-2340-504) — https://wa.me/628112340504
+- **WhatsApp:** 0811-2340-504 (+62 811-2340-504) | https://wa.me/628112340504
 - **Email:** admin.nexoraspace@gmail.com
 - **Language Support:** Bahasa Indonesia & English
 - **Location:** Bandung, West Java, Indonesia

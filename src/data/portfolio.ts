@@ -191,8 +191,8 @@ export const portfolioData: PortfolioItem[] = [
       en: "A massive product catalog suffered from widespread orphan pages, internal redirect chains, oversized title tags, and sluggish initial server response times (TTFB).",
     },
     solution: {
-      id: "Menganalisis 26 dataset crawl Ahrefs untuk memetakan akar masalah—termasuk 8.690 halaman orphan, 12.590 tautan redirect, 3.929 judul berlebih, dan bottleneck TTFB—lalu menyusun rencana aksi perbaikan teknis bertahap pada platform Shopify.",
-      en: "Analyzed 26 Ahrefs crawl datasets to pinpoint root causes—mapping 8,690 orphan pages, 12,590 redirect links, 3,929 long titles, and TTFB bottlenecks—delivering an actionable 3-priority Shopify remediation roadmap.",
+      id: "Menganalisis 26 dataset crawl Ahrefs untuk memetakan akar masalah, termasuk 8.690 halaman orphan, 12.590 tautan redirect, 3.929 judul berlebih, dan bottleneck TTFB, lalu menyusun rencana aksi perbaikan teknis bertahap pada platform Shopify.",
+      en: "Analyzed 26 Ahrefs crawl datasets to pinpoint root causes, mapping 8,690 orphan pages, 12,590 redirect links, 3,929 long titles, and TTFB bottlenecks, delivering an actionable 3-priority Shopify remediation roadmap.",
     },
     highlights: {
       id: [

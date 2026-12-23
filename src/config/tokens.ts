@@ -1,5 +1,5 @@
 /**
- * Centralized Design Tokens — Clarity Blue System
+ * Centralized Design Tokens: Clarity Blue System
  * Mirrors CSS custom properties declared in src/app/globals.css
  */
 export const designTokens = {

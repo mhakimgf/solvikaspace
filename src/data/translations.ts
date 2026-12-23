@@ -24,7 +24,7 @@ export const translations = {
         "SEO & GEO Ready",
         "IT Problem Solving",
       ],
-      previewLabel: "Pratinjau Ekosistem — Ilustrasi",
+      previewLabel: "Ekosistem Terhubung",
       previewTitle: "SolvikaSpace Digital Nexus",
     },
     valueProp: {
@@ -34,7 +34,7 @@ export const translations = {
         {
           title: "Solusi Disesuaikan (Tailored Solutions)",
           description:
-            "Setiap sistem dan website dirancang berdasarkan alur kerja, skala, dan karakter bisnis Anda—bukan template kaku.",
+            "Setiap sistem dan website dirancang berdasarkan alur kerja, skala, dan karakter bisnis Anda, bukan template kaku.",
         },
         {
           title: "Berorientasi Bisnis (Business-Oriented)",
@@ -168,14 +168,14 @@ export const translations = {
       whatsappLabel: "WhatsApp",
       emailLabel: "Email",
       locationLabel: "Basis Operasional",
-      locationValue: "Bandung, Jawa Barat — Melayani seluruh Indonesia",
+      locationValue: "Bandung, Jawa Barat | Melayani seluruh Indonesia",
       socialPlaceholderNote: "Kanal media sosial sedang dalam persiapan resmi.",
     },
     contactPage: {
       eyebrow: "KONSULTASI GRATIS",
       headline: "Mari Selesaikan Masalah Digital Bisnis Anda.",
       description:
-        "Jelaskan tantangan yang sedang dihadapi—mulai dari pembuatan website, perbaikan SEO/GEO, pengembangan sistem informasi, hingga kendala teknis IT. Pesan Anda akan langsung tersusun rapi untuk dikirim ke WhatsApp atau Email.",
+        "Jelaskan tantangan yang sedang dihadapi, mulai dari pembuatan website, perbaikan SEO/GEO, pengembangan sistem informasi, hingga kendala teknis IT. Pesan Anda akan langsung tersusun rapi untuk dikirim ke WhatsApp atau Email.",
       directChannelsTitle: "Hubungi Langsung",
       responseExpectation: "Diskusi awal gratis tanpa komitmen. Kami membantu memetakan solusi paling efisien sesuai kebutuhan usaha Anda.",
       form: {
@@ -229,7 +229,7 @@ export const translations = {
           title: "3. Forward",
           subtitle: "Kemajuan & Penyelesaian Hingga Tuntas",
           description:
-            "Kami tidak berhenti pada peluncuran tampilan—kami memastikan sistem berjalan stabil, terindeks baik di mesin pencari & AI, dan siap dipakai bekerja.",
+            "Kami tidak berhenti pada peluncuran tampilan. Kami memastikan sistem berjalan stabil, terindeks baik di mesin pencari & AI, dan siap dipakai bekerja.",
         },
       ],
       capabilitiesTitle: "Cakupan Penyelesaian Masalah IT",
@@ -238,7 +238,7 @@ export const translations = {
     },
     notFound: {
       eyebrow: "HALAMAN TIDAK DITEMUKAN",
-      title: "404 — Rute Digital Tidak Ditemukan",
+      title: "404: Rute Digital Tidak Ditemukan",
       description:
         "Halaman yang Anda cari mungkin telah dipindahkan atau alamat URL belum tepat. Silakan kembali ke beranda atau jelajahi layanan kami.",
       backHome: "Kembali ke Beranda",
@@ -270,7 +270,7 @@ export const translations = {
         "SEO & GEO Ready",
         "End-to-End IT Solving",
       ],
-      previewLabel: "Ecosystem Preview — Illustrative",
+      previewLabel: "Connected Ecosystem",
       previewTitle: "SolvikaSpace Digital Nexus",
     },
     valueProp: {
@@ -402,7 +402,7 @@ export const translations = {
     finalCta: {
       headline: "Ready to Transform Your Business?",
       description:
-        "Every business faces unique technical challenges. Let's discuss your requirements and design the right technology solution—built to completion.",
+        "Every business faces unique technical challenges. Let's discuss your requirements and design the right technology solution, built to completion.",
       primaryCta: "Start Consultation",
       secondaryCta: "Or submit project details on our Contact page",
       subtext: "Tell us about your project. Let's build something meaningful.",
@@ -414,14 +414,14 @@ export const translations = {
       whatsappLabel: "WhatsApp",
       emailLabel: "Email",
       locationLabel: "Operations Base",
-      locationValue: "Bandung, West Java — Serving businesses across Indonesia",
+      locationValue: "Bandung, West Java | Serving businesses across Indonesia",
       socialPlaceholderNote: "Official social channels are currently being prepared.",
     },
     contactPage: {
       eyebrow: "FREE CONSULTATION",
       headline: "Let's Solve Your Business Digital Challenges.",
       description:
-        "Share what you are facing—from building a high-converting website, fixing SEO/GEO visibility, developing an information system, to resolving recurring IT issues. Your brief will be formatted neatly for WhatsApp or Email.",
+        "Share what you are facing, from building a high-converting website, fixing SEO/GEO visibility, developing an information system, to resolving recurring IT issues. Your brief will be formatted neatly for WhatsApp or Email.",
       directChannelsTitle: "Direct Channels",
       responseExpectation: "Initial discovery consultation is free with no obligation. We help map the most practical path forward.",
       form: {
@@ -475,7 +475,7 @@ export const translations = {
           title: "3. Forward",
           subtitle: "Progress & Complete Execution",
           description:
-            "We go beyond surface visuals—ensuring systems run reliably, rank in search and AI discovery, and solve real problems.",
+            "We go beyond surface visuals, ensuring systems run reliably, rank in search and AI discovery, and solve real problems.",
         },
       ],
       capabilitiesTitle: "End-to-End IT Problem Solving",
@@ -484,7 +484,7 @@ export const translations = {
     },
     notFound: {
       eyebrow: "PAGE NOT FOUND",
-      title: "404 — Digital Route Not Found",
+      title: "404: Digital Route Not Found",
       description:
         "The page you requested may have moved or the URL may be incorrect. Return to our homepage or explore our services.",
       backHome: "Back to Home",

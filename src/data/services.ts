@@ -61,7 +61,7 @@ export const servicesData: ServiceItem[] = [
     },
     overview: {
       id: "Kami merancang dan membangun website profesional mulai dari company profile perusahaan, landing page kampanye iklan, katalog produk, hingga toko online. Setiap website dibuat dengan struktur kode bersih, kecepatan akses tinggi, dan fondasi SEO yang rapi.",
-      en: "We design and engineer professional websites ranging from corporate profiles and ad campaign landing pages to product catalogs and e-commerce storefronts—built on clean code, fast loading performance, and solid SEO fundamentals.",
+      en: "We design and engineer professional websites ranging from corporate profiles and ad campaign landing pages to product catalogs and e-commerce storefronts, built on clean code, fast loading performance, and solid SEO fundamentals.",
     },
     highlights: {
       id: [
@@ -148,8 +148,8 @@ export const servicesData: ServiceItem[] = [
       en: "Manage inventory, transactions, team workflows, and operational reporting through an integrated web-based information system.",
     },
     overview: {
-      id: "Hentikan ketergantungan pada spreadsheet yang rawan selisih dan pencatatan kertas yang lambat. Kami membangun sistem informasi operasional berbasis web—mulai dari manajemen gudang, stock opname, POS, hingga dashboard administrasi multi-role.",
-      en: "Eliminate error-prone spreadsheets and slow paper logs. We build web-based operational information systems—from warehouse inventory and stock opname to POS and multi-role administration dashboards.",
+      id: "Hentikan ketergantungan pada spreadsheet yang rawan selisih dan pencatatan kertas yang lambat. Kami membangun sistem informasi operasional berbasis web, mulai dari manajemen gudang, stock opname, POS, hingga dashboard administrasi multi-role.",
+      en: "Eliminate error-prone spreadsheets and slow paper logs. We build web-based operational information systems, from warehouse inventory and stock opname to POS and multi-role administration dashboards.",
     },
     highlights: {
       id: [
@@ -226,8 +226,8 @@ export const servicesData: ServiceItem[] = [
       en: "Bespoke web applications and software tools engineered specifically around your unique business logic and workflows.",
     },
     overview: {
-      id: "Ketika software siap pakai tidak mampu memenuhi kebutuhan spesifik bisnis Anda, kami merancang aplikasi custom dari awal—mulai dari portal klien interaktif, kalkulator/estimator teknis, integrasi AI & API pihak ketiga, hingga manajemen database kompleks.",
-      en: "When off-the-shelf software cannot match your unique requirements, we engineer bespoke applications—including interactive client portals, technical estimators, third-party API & AI integrations, and custom backend services.",
+      id: "Ketika software siap pakai tidak mampu memenuhi kebutuhan spesifik bisnis Anda, kami merancang aplikasi custom dari awal, mulai dari portal klien interaktif, kalkulator/estimator teknis, integrasi AI & API pihak ketiga, hingga manajemen database kompleks.",
+      en: "When off-the-shelf software cannot match your unique requirements, we engineer bespoke applications, including interactive client portals, technical estimators, third-party API & AI integrations, and custom backend services.",
     },
     highlights: {
       id: [
@@ -381,7 +381,7 @@ export const servicesData: ServiceItem[] = [
     },
     overview: {
       id: "Tidak semua masalah butuh membuat software mahal dari nol. Kami membantu memetakan arsitektur IT yang paling masuk akal: mengintegrasikan WhatsApp/CRM, membangun alur otomasi data, memilih stack yang efisien, serta menyusun roadmap digitalisasi bertahap.",
-      en: "Not every problem requires building heavy software from scratch. We help you choose the smartest IT architecture—connecting WhatsApp/CRM workflows, automating repetitive reporting, selecting lean tech stacks, and planning phased digitalization.",
+      en: "Not every problem requires building heavy software from scratch. We help you choose the smartest IT architecture: connecting WhatsApp/CRM workflows, automating repetitive reporting, selecting lean tech stacks, and planning phased digitalization.",
     },
     highlights: {
       id: [
@@ -438,7 +438,7 @@ export const servicesData: ServiceItem[] = [
           en: "Can I book a consultation even if I am not sure which technical solution I need?",
         },
         answer: {
-          id: "Tentu. Cukup ceritakan masalah operasional atau target bisnis Anda di sesi konsultasi gratis—kami akan membantu merumuskan opsi teknis terbaik beserta estimasinya.",
+          id: "Tentu. Cukup ceritakan masalah operasional atau target bisnis Anda di sesi konsultasi gratis. Kami akan membantu merumuskan opsi teknis terbaik beserta estimasinya.",
           en: "Absolutely. Just share your operational bottleneck or business goal during a free consultation, and we will help outline the most suitable technical options.",
         },
       },

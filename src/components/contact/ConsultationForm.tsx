@@ -67,7 +67,7 @@ export function ConsultationForm({ initialService }: ConsultationFormProps) {
     if (!validate()) return;
     const summary = buildSummaryText();
     setSubmittedSummary(summary);
-    const subject = `[SolvikaSpace Consultation] ${service} — ${name.trim()}`;
+    const subject = `[SolvikaSpace Consultation] ${service} - ${name.trim()}`;
     window.location.href = buildMailtoUrl(subject, summary);
   };
 
