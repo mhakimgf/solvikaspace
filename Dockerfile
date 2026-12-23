@@ -6,7 +6,7 @@ COPY package.json package-lock.json ./
 RUN npm ci --no-audit --no-fund
 
 COPY . .
-ARG NEXT_PUBLIC_SITE_URL=https://nexoraspace.my.id
+ARG NEXT_PUBLIC_SITE_URL=https://solvikaspace.biz.id
 ENV NEXT_PUBLIC_SITE_URL=${NEXT_PUBLIC_SITE_URL}
 ENV NEXT_TELEMETRY_DISABLED=1
 

@@ -1,7 +1,7 @@
 export const siteConfig = {
   name: "SolvikaSpace",
   legalName: "SolvikaSpace Digital Solutions Studio",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://nexoraspace.my.id",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://solvikaspace.biz.id",
   taglineEn: "Your Technology Partner for Business Growth.",
   taglineId: "Solusi Digital untuk Bisnis yang Terus Berkembang.",
   brandConcept: "Beyond Digital Space",
