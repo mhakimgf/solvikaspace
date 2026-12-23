@@ -1,11 +1,12 @@
 services:
-  nexoraspace-web:
+  solvikaspace-web:
     build:
       context: .
       dockerfile: Dockerfile
       args:
         NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-https://solvikaspace.biz.id}
-    container_name: nexoraspace-web
+    image: solvikaspace-web:latest
+    container_name: solvikaspace-web
     restart: unless-stopped
     ports:
       - "3080:80"
