@@ -1,7 +1,24 @@
 "use client";
 
-import React from "react";
-import { CheckCircle2, Globe, SearchCheck, Layers, Cpu } from "lucide-react";
+import React, { useState } from "react";
+import dynamic from "next/dynamic";
+import {
+  CheckCircle2,
+  Globe,
+  SearchCheck,
+  Layers,
+  Cpu,
+  Move3d,
+} from "lucide-react";
+import { useLanguage } from "@/lib/i18n/LanguageContext";
+
+const DigitalNexusCanvas = dynamic(
+  () =>
+    import("@/components/brand/DigitalNexusCanvas").then(
+      (mod) => mod.DigitalNexusCanvas
+    ),
+  { ssr: false }
+);
 
 interface DigitalNexusVisualProps {
   previewLabel: string;
@@ -12,6 +29,15 @@ export function DigitalNexusVisual({
   previewLabel,
   previewTitle,
 }: DigitalNexusVisualProps) {
+  const { lang } = useLanguage();
+  const [canvasReady, setCanvasReady] = useState(false);
+  const [canvasFailed, setCanvasFailed] = useState(false);
+
+  const interactiveHint =
+    lang === "id"
+      ? "3D Interaktif · Geser untuk putar"
+      : "Interactive 3D · Drag to orbit";
+
   return (
     <div className="relative mx-auto w-full max-w-[540px] select-none">
       {/* Soft radial aura */}
@@ -41,128 +67,136 @@ export function DigitalNexusVisual({
           </span>
         </div>
 
-        {/* Central Digital Nexus SVG combining Dotted Orbital Sphere + Faceted Crystal Brackets */}
-        <div className="relative overflow-hidden rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-6">
-          <svg
-            viewBox="0 0 460 280"
-            className="mx-auto h-auto w-full max-w-[440px]"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-            role="img"
-            aria-label="SolvikaSpace Digital Nexus architectural illustration"
-          >
-            <defs>
-              <linearGradient id="prismTop" x1="270" y1="22" x2="402" y2="148" gradientUnits="userSpaceOnUse">
-                <stop stopColor="#60A5FA" stopOpacity="0.45" />
-                <stop offset="1" stopColor="#2563EB" stopOpacity="0.88" />
-              </linearGradient>
-              <linearGradient id="prismBottom" x1="58" y1="136" x2="188" y2="254" gradientUnits="userSpaceOnUse">
-                <stop stopColor="#2563EB" stopOpacity="0.88" />
-                <stop offset="1" stopColor="#93C5FD" stopOpacity="0.38" />
-              </linearGradient>
-              <radialGradient id="coreGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(230 140) scale(110)">
-                <stop stopColor="#2563EB" stopOpacity="0.18" />
-                <stop offset="1" stopColor="#2563EB" stopOpacity="0" />
-              </radialGradient>
-            </defs>
-
+        {/* Central Digital Nexus Stage: Instant SVG placeholder + Three.js WebGL 3D crossfade */}
+        <div className="relative overflow-hidden rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 pb-5 pt-4">
+          <div className="relative h-[280px] w-full sm:h-[310px]">
             {/* Subtle background geometric grid */}
-            <g stroke="#CBD5E1" strokeOpacity="0.4" strokeWidth="0.75">
-              <line x1="20" y1="70" x2="440" y2="70" />
-              <line x1="20" y1="140" x2="440" y2="140" />
-              <line x1="20" y1="210" x2="440" y2="210" />
-              <line x1="115" y1="16" x2="115" y2="264" />
-              <line x1="230" y1="16" x2="230" y2="264" />
-              <line x1="345" y1="16" x2="345" y2="264" />
-            </g>
+            <div
+              className="nexus-grid-bg pointer-events-none absolute inset-0 opacity-60"
+              aria-hidden="true"
+            />
 
-            {/* Radial core glow */}
-            <circle cx="230" cy="140" r="110" fill="url(#coreGlow)" />
+            {/* Static SVG placeholder / fallback (stays visible until WebGL first frame renders) */}
+            <div
+              className={`absolute inset-0 flex items-center justify-center transition-opacity duration-500 ${
+                canvasReady && !canvasFailed
+                  ? "pointer-events-none opacity-0"
+                  : "opacity-100"
+              }`}
+            >
+              <svg
+                viewBox="0 0 460 280"
+                className="mx-auto h-full w-full max-w-[430px]"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="SolvikaSpace Digital Nexus architectural illustration"
+              >
+                <defs>
+                  <linearGradient id="prismTop" x1="270" y1="22" x2="402" y2="148" gradientUnits="userSpaceOnUse">
+                    <stop stopColor="#60A5FA" stopOpacity="0.45" />
+                    <stop offset="1" stopColor="#2563EB" stopOpacity="0.88" />
+                  </linearGradient>
+                  <linearGradient id="prismBottom" x1="58" y1="136" x2="188" y2="254" gradientUnits="userSpaceOnUse">
+                    <stop stopColor="#2563EB" stopOpacity="0.88" />
+                    <stop offset="1" stopColor="#93C5FD" stopOpacity="0.38" />
+                  </linearGradient>
+                  <radialGradient id="coreGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(230 140) scale(110)">
+                    <stop stopColor="#2563EB" stopOpacity="0.18" />
+                    <stop offset="1" stopColor="#2563EB" stopOpacity="0" />
+                  </radialGradient>
+                </defs>
 
-            {/* Dotted wireframe latitude rings (inspired by Image 2) */}
-            <g stroke="#93C5FD" strokeWidth="1" strokeDasharray="2 4" strokeOpacity="0.8">
-              <circle cx="230" cy="140" r="88" />
-              <ellipse cx="230" cy="140" rx="88" ry="66" />
-              <ellipse cx="230" cy="140" rx="88" ry="42" />
-              <ellipse cx="230" cy="140" rx="88" ry="18" />
-              <ellipse cx="230" cy="140" rx="46" ry="88" />
-            </g>
+                <circle cx="230" cy="140" r="110" fill="url(#coreGlow)" />
 
-            {/* Sweeping solid & dashed orbital paths with connection nodes */}
-            <g className="animate-nexus-orbit">
-              <ellipse
-                cx="230"
-                cy="140"
-                rx="132"
-                ry="54"
-                transform="rotate(-22 230 140)"
-                stroke="#2563EB"
-                strokeWidth="1.6"
-                strokeOpacity="0.72"
-              />
-              <ellipse
-                cx="230"
-                cy="140"
-                rx="126"
-                ry="50"
-                transform="rotate(28 230 140)"
-                stroke="#2563EB"
-                strokeWidth="1.5"
-                strokeDasharray="6 5"
-                strokeOpacity="0.65"
-              />
-              {/* Orbital nodes */}
-              <circle cx="110" cy="186" r="5" fill="#2563EB" />
-              <circle cx="350" cy="94" r="5" fill="#2563EB" />
-              <circle cx="122" cy="84" r="4.5" fill="#60A5FA" stroke="#FFFFFF" strokeWidth="1.5" />
-              <circle cx="338" cy="198" r="4.5" fill="#1D4ED8" stroke="#FFFFFF" strokeWidth="1.5" />
-            </g>
+                <g stroke="#93C5FD" strokeWidth="1" strokeDasharray="2 4" strokeOpacity="0.8">
+                  <circle cx="230" cy="140" r="88" />
+                  <ellipse cx="230" cy="140" rx="88" ry="66" />
+                  <ellipse cx="230" cy="140" rx="88" ry="42" />
+                  <ellipse cx="230" cy="140" rx="88" ry="18" />
+                  <ellipse cx="230" cy="140" rx="46" ry="88" />
+                </g>
 
-            {/* Faceted modular crystal brackets (inspired by Image 1) */}
-            {/* Top-right translucent prism bracket */}
-            <g opacity="0.92">
-              <path
-                d="M274 36L378 36L378 134L348 150L348 66L258 66L274 36Z"
-                fill="url(#prismTop)"
-                stroke="#2563EB"
-                strokeWidth="1.2"
-                strokeLinejoin="round"
-              />
-              <path
-                d="M274 36L258 66L348 66L364 36"
-                fill="#FFFFFF"
-                fillOpacity="0.32"
-                stroke="#60A5FA"
-                strokeWidth="0.9"
-              />
-            </g>
+                <g className="animate-nexus-orbit">
+                  <ellipse
+                    cx="230"
+                    cy="140"
+                    rx="132"
+                    ry="54"
+                    transform="rotate(-22 230 140)"
+                    stroke="#2563EB"
+                    strokeWidth="1.6"
+                    strokeOpacity="0.72"
+                  />
+                  <ellipse
+                    cx="230"
+                    cy="140"
+                    rx="126"
+                    ry="50"
+                    transform="rotate(28 230 140)"
+                    stroke="#2563EB"
+                    strokeWidth="1.5"
+                    strokeDasharray="6 5"
+                    strokeOpacity="0.65"
+                  />
+                  <circle cx="110" cy="186" r="5" fill="#2563EB" />
+                  <circle cx="350" cy="94" r="5" fill="#2563EB" />
+                  <circle cx="122" cy="84" r="4.5" fill="#60A5FA" stroke="#FFFFFF" strokeWidth="1.5" />
+                  <circle cx="338" cy="198" r="4.5" fill="#1D4ED8" stroke="#FFFFFF" strokeWidth="1.5" />
+                </g>
 
-            {/* Bottom-left translucent prism bracket */}
-            <g opacity="0.92">
-              <path
-                d="M82 146L112 130L112 214L202 214L186 244L82 244L82 146Z"
-                fill="url(#prismBottom)"
-                stroke="#2563EB"
-                strokeWidth="1.2"
-                strokeLinejoin="round"
-              />
-              <path
-                d="M112 214L202 214L186 244L96 244Z"
-                fill="#FFFFFF"
-                fillOpacity="0.28"
-                stroke="#60A5FA"
-                strokeWidth="0.9"
-              />
-            </g>
+                <g opacity="0.92">
+                  <path
+                    d="M274 36L378 36L378 134L348 150L348 66L258 66L274 36Z"
+                    fill="url(#prismTop)"
+                    stroke="#2563EB"
+                    strokeWidth="1.2"
+                    strokeLinejoin="round"
+                  />
+                </g>
 
-            {/* Central Nexus Core */}
-            <circle cx="230" cy="140" r="22" fill="#FFFFFF" stroke="#2563EB" strokeWidth="2" />
-            <circle cx="230" cy="140" r="11" fill="#172554" />
-            <circle cx="230" cy="140" r="4.5" fill="#60A5FA" />
-          </svg>
+                <g opacity="0.92">
+                  <path
+                    d="M82 146L112 130L112 214L202 214L186 244L82 244L82 146Z"
+                    fill="url(#prismBottom)"
+                    stroke="#2563EB"
+                    strokeWidth="1.2"
+                    strokeLinejoin="round"
+                  />
+                </g>
 
-          {/* Bottom-left illustrative module card */}
-          <div className="animate-nexus-float mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
+                <circle cx="230" cy="140" r="22" fill="#FFFFFF" stroke="#2563EB" strokeWidth="2" />
+                <circle cx="230" cy="140" r="11" fill="#172554" />
+                <circle cx="230" cy="140" r="4.5" fill="#60A5FA" />
+              </svg>
+            </div>
+
+            {/* Interactive Three.js WebGL 3D Digital Nexus */}
+            {!canvasFailed && (
+              <div
+                className={`absolute inset-0 transition-opacity duration-500 ${
+                  canvasReady ? "opacity-100" : "opacity-0"
+                }`}
+              >
+                <DigitalNexusCanvas
+                  className="h-full w-full"
+                  onReady={() => setCanvasReady(true)}
+                  onError={() => setCanvasFailed(true)}
+                />
+              </div>
+            )}
+
+            {/* Interactive hint pill */}
+            {canvasReady && !canvasFailed && (
+              <div className="pointer-events-none absolute bottom-1 right-1 inline-flex items-center gap-1.5 rounded-full border border-[#E2E8F0] bg-white/90 px-2.5 py-1 text-[11px] font-medium text-[#475569] shadow-2xs backdrop-blur-xs">
+                <Move3d className="h-3.5 w-3.5 text-[#2563EB]" />
+                <span>{interactiveHint}</span>
+              </div>
+            )}
+          </div>
+
+          {/* Bottom illustrative capability cards */}
+          <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2">
             <div className="rounded-lg border border-[#E2E8F0] bg-white p-3 shadow-xs">
               <div className="flex items-center justify-between">
                 <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0F172A]">
