@@ -27,15 +27,15 @@ export function ServiceDetailClient({ service }: ServiceDetailClientProps) {
 
   const waHref = buildWhatsAppUrl(
     lang === "id"
-      ? `Halo NexoraSpace, saya ingin berkonsultasi mengenai layanan ${service.title.id}.`
-      : `Hello NexoraSpace, I would like to discuss ${service.title.en} for my business.`
+      ? `Halo SolvikaSpace, saya ingin berkonsultasi mengenai layanan ${service.title.id}.`
+      : `Hello SolvikaSpace, I would like to discuss ${service.title.en} for my business.`
   );
 
   const copy =
     lang === "id"
       ? {
           back: "Semua Layanan",
-          eyebrow: "DETAIL LAYANAN NEXORASPACE",
+          eyebrow: "DETAIL LAYANAN SOLVIKASPACE",
           ctaPrimary: "Konsultasi Layanan Ini",
           ctaForm: "Isi Form Kebutuhan",
           problemsTitle: "Masalah yang Kami Bantu Selesaikan",
@@ -45,7 +45,7 @@ export function ServiceDetailClient({ service }: ServiceDetailClientProps) {
         }
       : {
           back: "All Services",
-          eyebrow: "NEXORASPACE SERVICE DETAIL",
+          eyebrow: "SOLVIKASPACE SERVICE DETAIL",
           ctaPrimary: "Discuss This Service",
           ctaForm: "Fill Project Brief",
           problemsTitle: "Problems We Solve",

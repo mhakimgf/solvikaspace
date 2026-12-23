@@ -14,8 +14,8 @@ export function ProductsPageClient() {
 
   const note =
     lang === "id"
-      ? "Seluruh produk di bawah ini merupakan inisiatif SaaS sekunder NexoraSpace yang saat ini berada dalam tahap pengembangan dan validasi kebutuhan pengguna. Jika bisnis Anda membutuhkan sistem serupa yang disesuaikan sekarang juga, kami dapat membangunnya sebagai solusi custom."
-      : "All modules below represent NexoraSpace's secondary SaaS initiatives currently in development and early validation. If your business requires these capabilities tailored right now, we can deliver them via custom implementation.";
+      ? "Seluruh produk di bawah ini merupakan inisiatif SaaS sekunder SolvikaSpace yang saat ini berada dalam tahap pengembangan dan validasi kebutuhan pengguna. Jika bisnis Anda membutuhkan sistem serupa yang disesuaikan sekarang juga, kami dapat membangunnya sebagai solusi custom."
+      : "All modules below represent SolvikaSpace's secondary SaaS initiatives currently in development and early validation. If your business requires these capabilities tailored right now, we can deliver them via custom implementation.";
 
   return (
     <>

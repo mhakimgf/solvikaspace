@@ -28,13 +28,13 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "NexoraSpace — Solusi Digital & Partner Teknologi Bisnis",
-    template: "%s | NexoraSpace",
+    default: "SolvikaSpace — Solusi Digital & Partner Teknologi Bisnis",
+    template: "%s | SolvikaSpace",
   },
   description:
-    "NexoraSpace adalah studio solusi digital di Indonesia untuk pembuatan website, sistem informasi, custom software, optimasi SEO & GEO (AI Search), konsultasi IT, dan penyelesaian masalah teknis bisnis hingga tuntas.",
+    "SolvikaSpace adalah studio solusi digital di Indonesia untuk pembuatan website, sistem informasi, custom software, optimasi SEO & GEO (AI Search), konsultasi IT, dan penyelesaian masalah teknis bisnis hingga tuntas.",
   keywords: [
-    "NexoraSpace",
+    "SolvikaSpace",
     "Jasa Pembuatan Website",
     "Sistem Informasi Bisnis",
     "Custom Software Development",
@@ -56,24 +56,24 @@ export const metadata: Metadata = {
     alternateLocale: ["en_US"],
     url: siteConfig.url,
     siteName: siteConfig.name,
-    title: "NexoraSpace — Solusi Digital untuk Bisnis yang Terus Berkembang",
+    title: "SolvikaSpace — Solusi Digital untuk Bisnis yang Terus Berkembang",
     description:
       "Partner teknologi untuk website, sistem informasi, custom software, optimasi SEO & GEO, dan otomatisasi operasional bisnis di Indonesia.",
     images: [
       {
-        url: "/og-nexoraspace.svg",
+        url: "/og-solvikaspace.svg",
         width: 1200,
         height: 630,
-        alt: "NexoraSpace Digital Solutions Studio",
+        alt: "SolvikaSpace Digital Solutions Studio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "NexoraSpace — Solusi Digital untuk Bisnis yang Terus Berkembang",
+    title: "SolvikaSpace — Solusi Digital untuk Bisnis yang Terus Berkembang",
     description:
       "Website Development, Information Systems, Custom Software, SEO & GEO Optimization, dan IT Problem Solving hingga tuntas.",
-    images: ["/og-nexoraspace.svg"],
+    images: ["/og-solvikaspace.svg"],
   },
   robots: {
     index: true,

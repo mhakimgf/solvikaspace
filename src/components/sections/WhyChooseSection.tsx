@@ -14,7 +14,7 @@ export function WhyChooseSection() {
 
   return (
     <section
-      id="why-nexoraspace"
+      id="why-solvikaspace"
       className="relative overflow-hidden border-y border-[#E2E8F0] bg-white py-20 lg:py-24"
     >
       <NexusBackdrop variant="light" />

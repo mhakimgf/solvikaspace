@@ -106,12 +106,12 @@ export const servicesData: ServiceItem[] = [
       ],
     },
     seoTitle: {
-      id: "Jasa Pembuatan Website & Landing Page Profesional | NexoraSpace",
-      en: "Professional Website & Landing Page Development | NexoraSpace",
+      id: "Jasa Pembuatan Website & Landing Page Profesional | SolvikaSpace",
+      en: "Professional Website & Landing Page Development | SolvikaSpace",
     },
     seoDescription: {
-      id: "Layanan pembuatan website company profile, landing page konversi tinggi, dan website bisnis modern berbasis Next.js oleh NexoraSpace.",
-      en: "Corporate websites, high-converting landing pages, and modern Next.js web platforms tailored for growing businesses by NexoraSpace.",
+      id: "Layanan pembuatan website company profile, landing page konversi tinggi, dan website bisnis modern berbasis Next.js oleh SolvikaSpace.",
+      en: "Corporate websites, high-converting landing pages, and modern Next.js web platforms tailored for growing businesses by SolvikaSpace.",
     },
     faqs: [
       {
@@ -120,8 +120,8 @@ export const servicesData: ServiceItem[] = [
           en: "Are mobile responsiveness and speed optimization included?",
         },
         answer: {
-          id: "Ya. Seluruh website NexoraSpace dikembangkan dengan pendekatan mobile-first, aset gambar/SVG teroptimasi, dan struktur semantik agar cepat diakses di jaringan seluler Indonesia.",
-          en: "Yes. Every NexoraSpace website is built mobile-first with optimized assets and clean semantic markup for fast loading even on mobile networks.",
+          id: "Ya. Seluruh website SolvikaSpace dikembangkan dengan pendekatan mobile-first, aset gambar/SVG teroptimasi, dan struktur semantik agar cepat diakses di jaringan seluler Indonesia.",
+          en: "Yes. Every SolvikaSpace website is built mobile-first with optimized assets and clean semantic markup for fast loading even on mobile networks.",
         },
       },
       {
@@ -194,8 +194,8 @@ export const servicesData: ServiceItem[] = [
       ],
     },
     seoTitle: {
-      id: "Jasa Pembuatan Sistem Informasi & Manajemen Gudang | NexoraSpace",
-      en: "Information System & Inventory Management Development | NexoraSpace",
+      id: "Jasa Pembuatan Sistem Informasi & Manajemen Gudang | SolvikaSpace",
+      en: "Information System & Inventory Management Development | SolvikaSpace",
     },
     seoDescription: {
       id: "Pengembangan sistem informasi bisnis terintegrasi: manajemen stok gudang, stock opname QR, POS, sistem administrasi, dan dashboard laporan.",
@@ -270,8 +270,8 @@ export const servicesData: ServiceItem[] = [
       ],
     },
     seoTitle: {
-      id: "Jasa Custom Software & Web App Development | NexoraSpace",
-      en: "Custom Software & Web Application Development | NexoraSpace",
+      id: "Jasa Custom Software & Web App Development | SolvikaSpace",
+      en: "Custom Software & Web Application Development | SolvikaSpace",
     },
     seoDescription: {
       id: "Pengembangan aplikasi web custom, integrasi API, kalkulator interaktif, dan sistem bisnis khusus sesuai alur kerja perusahaan.",
@@ -348,8 +348,8 @@ export const servicesData: ServiceItem[] = [
       ],
     },
     seoTitle: {
-      id: "Jasa Audit Technical SEO & GEO (AI Search Optimization) | NexoraSpace",
-      en: "Technical SEO & GEO (Generative Engine Optimization) | NexoraSpace",
+      id: "Jasa Audit Technical SEO & GEO (AI Search Optimization) | SolvikaSpace",
+      en: "Technical SEO & GEO (Generative Engine Optimization) | SolvikaSpace",
     },
     seoDescription: {
       id: "Layanan optimasi SEO teknis, perbaikan crawl error, kecepatan Core Web Vitals, JSON-LD, dan GEO (llms.txt) agar bisnis mudah ditemukan di Google dan AI.",
@@ -424,8 +424,8 @@ export const servicesData: ServiceItem[] = [
       ],
     },
     seoTitle: {
-      id: "Jasa Konsultasi IT & Otomasi Proses Bisnis | NexoraSpace",
-      en: "IT Consulting & Business Process Automation | NexoraSpace",
+      id: "Jasa Konsultasi IT & Otomasi Proses Bisnis | SolvikaSpace",
+      en: "IT Consulting & Business Process Automation | SolvikaSpace",
     },
     seoDescription: {
       id: "Layanan konsultasi IT, integrasi sistem, otomatisasi alur kerja bisnis, dan perencanaan transformasi digital untuk UMKM dan perusahaan.",
@@ -500,8 +500,8 @@ export const servicesData: ServiceItem[] = [
       ],
     },
     seoTitle: {
-      id: "Jasa Perbaikan Website, Bug Fixing & Maintenance IT | NexoraSpace",
-      en: "IT Problem Solving, Bug Fixing & System Maintenance | NexoraSpace",
+      id: "Jasa Perbaikan Website, Bug Fixing & Maintenance IT | SolvikaSpace",
+      en: "IT Problem Solving, Bug Fixing & System Maintenance | SolvikaSpace",
     },
     seoDescription: {
       id: "Layanan penyelesaian masalah IT hingga tuntas: perbaikan bug website, setup server Docker, Cloudflare, dan maintenance aplikasi.",
@@ -510,8 +510,8 @@ export const servicesData: ServiceItem[] = [
     faqs: [
       {
         question: {
-          id: "Apakah NexoraSpace menerima perbaikan website atau sistem yang sudah ada?",
-          en: "Does NexoraSpace take over or fix existing websites and systems?",
+          id: "Apakah SolvikaSpace menerima perbaikan website atau sistem yang sudah ada?",
+          en: "Does SolvikaSpace take over or fix existing websites and systems?",
         },
         answer: {
           id: "Ya. Kami dapat mengaudit repositori atau server yang sudah ada, memperbaiki bug yang terjadi, mempercepat performa, hingga menambahkan fitur baru secara bertahap.",

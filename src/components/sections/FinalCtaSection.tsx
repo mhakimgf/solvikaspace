@@ -14,8 +14,8 @@ export function FinalCtaSection() {
 
   const waHref = buildWhatsAppUrl(
     lang === "id"
-      ? "Halo NexoraSpace, saya siap berkonsultasi untuk solusi digital bisnis saya."
-      : "Hello NexoraSpace, I am ready to discuss a digital solution for my business."
+      ? "Halo SolvikaSpace, saya siap berkonsultasi untuk solusi digital bisnis saya."
+      : "Hello SolvikaSpace, I am ready to discuss a digital solution for my business."
   );
 
   return (

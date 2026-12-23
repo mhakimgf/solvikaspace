@@ -25,10 +25,10 @@ export const translations = {
         "IT Problem Solving",
       ],
       previewLabel: "Pratinjau Ekosistem — Ilustrasi",
-      previewTitle: "NexoraSpace Digital Nexus",
+      previewTitle: "SolvikaSpace Digital Nexus",
     },
     valueProp: {
-      eyebrow: "MENGAPA NEXORASPACE",
+      eyebrow: "MENGAPA SOLVIKASPACE",
       headline: "Teknologi yang Tepat, untuk Kebutuhan Bisnis yang Nyata.",
       items: [
         {
@@ -60,7 +60,7 @@ export const translations = {
       eyebrow: "PENDEKATAN KAMI",
       headline: "Lebih dari Sekadar Teknologi. Kami Membangun Solusi.",
       description:
-        "Banyak bisnis menghadapi kendala bukan karena kekurangan software, melainkan karena sistem yang terpisah-pisah, proses manual yang rawan selisih, atau website yang tidak menghasilkan prospek. NexoraSpace menjembatani celah tersebut secara tuntas.",
+        "Banyak bisnis menghadapi kendala bukan karena kekurangan software, melainkan karena sistem yang terpisah-pisah, proses manual yang rawan selisih, atau website yang tidak menghasilkan prospek. SolvikaSpace menjembatani celah tersebut secara tuntas.",
       points: [
         {
           title: "Dirancang Mengikuti Alur Kerja Nyata",
@@ -83,7 +83,7 @@ export const translations = {
           detail: "Kode terstandar, cepat diakses, serta siap diindeks Google dan mesin pencari AI modern.",
         },
       ],
-      panelTitle: "Standar Rekayasa NexoraSpace",
+      panelTitle: "Standar Rekayasa SolvikaSpace",
       panelSubtitle: "Setiap proyek dibangun dengan fondasi yang terukur",
       pillars: [
         { label: "Nexus", desc: "Menghubungkan data, proses tim, dan pelanggan dalam satu alur." },
@@ -107,7 +107,7 @@ export const translations = {
       eyebrow: "EKOSISTEM PRODUK SAAS",
       headline: "Produk Digital untuk Operasional yang Lebih Cerdas.",
       description:
-        "Selain layanan pengembangan khusus, NexoraSpace tengah merancang rangkaian modul SaaS praktis untuk membantu UMKM dan bisnis mengelola operasional harian dengan lebih mudah.",
+        "Selain layanan pengembangan khusus, SolvikaSpace tengah merancang rangkaian modul SaaS praktis untuk membantu UMKM dan bisnis mengelola operasional harian dengan lebih mudah.",
       exploreCta: "Tanyakan Akses Awal",
       viewAll: "Lihat Roadmap Produk",
     },
@@ -151,7 +151,7 @@ export const translations = {
       eyebrow: "PERTANYAAN UMUM",
       headline: "Pertanyaan yang Sering Diajukan.",
       description:
-        "Jawaban ringkas mengenai layanan, alur kerja, hingga cara memulai konsultasi bersama NexoraSpace.",
+        "Jawaban ringkas mengenai layanan, alur kerja, hingga cara memulai konsultasi bersama SolvikaSpace.",
     },
     finalCta: {
       headline: "Siap Mengubah Tantangan Bisnis Menjadi Sistem yang Rapi?",
@@ -208,9 +208,9 @@ export const translations = {
       },
     },
     aboutPage: {
-      eyebrow: "TENTANG NEXORASPACE",
+      eyebrow: "TENTANG SOLVIKASPACE",
       headline: "Partner Teknologi untuk Bisnis yang Terus Bertumbuh.",
-      lead: "NexoraSpace adalah studio solusi digital yang berfokus menyelesaikan masalah bisnis dan operasional melalui rekayasa perangkat lunak, website, sistem informasi, dan optimasi pencarian modern.",
+      lead: "SolvikaSpace adalah studio solusi digital yang berfokus menyelesaikan masalah bisnis dan operasional melalui rekayasa perangkat lunak, website, sistem informasi, dan optimasi pencarian modern.",
       conceptTitle: "Filosofi: Beyond Digital Space",
       concepts: [
         {
@@ -234,7 +234,7 @@ export const translations = {
       ],
       capabilitiesTitle: "Cakupan Penyelesaian Masalah IT",
       capabilitiesDesc:
-        "Dari UMKM yang baru mendigitalkan bisnis hingga perusahaan yang membutuhkan sistem terintegrasi, NexoraSpace mendampingi dari perencanaan hingga masalah tuntas.",
+        "Dari UMKM yang baru mendigitalkan bisnis hingga perusahaan yang membutuhkan sistem terintegrasi, SolvikaSpace mendampingi dari perencanaan hingga masalah tuntas.",
     },
     notFound: {
       eyebrow: "HALAMAN TIDAK DITEMUKAN",
@@ -271,10 +271,10 @@ export const translations = {
         "End-to-End IT Solving",
       ],
       previewLabel: "Ecosystem Preview — Illustrative",
-      previewTitle: "NexoraSpace Digital Nexus",
+      previewTitle: "SolvikaSpace Digital Nexus",
     },
     valueProp: {
-      eyebrow: "WHY NEXORASPACE",
+      eyebrow: "WHY SOLVIKASPACE",
       headline: "The Right Technology for Real Business Needs.",
       items: [
         {
@@ -306,7 +306,7 @@ export const translations = {
       eyebrow: "OUR APPROACH",
       headline: "More Than Technology. We Build Solutions.",
       description:
-        "Most businesses struggle not from a lack of tools, but from disconnected systems, error-prone manual tracking, or websites that fail to convert. NexoraSpace bridges these gaps completely.",
+        "Most businesses struggle not from a lack of tools, but from disconnected systems, error-prone manual tracking, or websites that fail to convert. SolvikaSpace bridges these gaps completely.",
       points: [
         {
           title: "Solutions Tailored to Business Needs",
@@ -329,7 +329,7 @@ export const translations = {
           detail: "Maintainable codebases built with technical SEO, AI discoverability (GEO), and performance baked in.",
         },
       ],
-      panelTitle: "NexoraSpace Engineering Standards",
+      panelTitle: "SolvikaSpace Engineering Standards",
       panelSubtitle: "Every engagement is built on measurable fundamentals",
       pillars: [
         { label: "Nexus", desc: "Connecting data, teams, and customers in one coherent flow." },
@@ -353,7 +353,7 @@ export const translations = {
       eyebrow: "SAAS PRODUCT INITIATIVES",
       headline: "Digital Products for Smarter Business.",
       description:
-        "Alongside custom development services, NexoraSpace is crafting focused SaaS tools to help growing businesses streamline daily operations.",
+        "Alongside custom development services, SolvikaSpace is crafting focused SaaS tools to help growing businesses streamline daily operations.",
       exploreCta: "Request Early Access",
       viewAll: "View Product Roadmap",
     },
@@ -454,9 +454,9 @@ export const translations = {
       },
     },
     aboutPage: {
-      eyebrow: "ABOUT NEXORASPACE",
+      eyebrow: "ABOUT SOLVIKASPACE",
       headline: "Your Technology Partner for Business Growth.",
-      lead: "NexoraSpace is a digital solutions studio focused on solving real business and operational problems through custom software engineering, web development, information systems, and modern search optimization.",
+      lead: "SolvikaSpace is a digital solutions studio focused on solving real business and operational problems through custom software engineering, web development, information systems, and modern search optimization.",
       conceptTitle: "Philosophy: Beyond Digital Space",
       concepts: [
         {
@@ -480,7 +480,7 @@ export const translations = {
       ],
       capabilitiesTitle: "End-to-End IT Problem Solving",
       capabilitiesDesc:
-        "From SMEs launching their first digital presence to organizations replacing spreadsheet bottlenecks with custom systems, NexoraSpace stays with you until the job is done.",
+        "From SMEs launching their first digital presence to organizations replacing spreadsheet bottlenecks with custom systems, SolvikaSpace stays with you until the job is done.",
     },
     notFound: {
       eyebrow: "PAGE NOT FOUND",

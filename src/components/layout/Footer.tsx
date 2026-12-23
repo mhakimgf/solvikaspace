@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { Mail, MessageSquare, MapPin } from "lucide-react";
-import { NexoraLogo } from "@/components/brand/NexoraLogo";
+import { SolvikaLogo } from "@/components/brand/SolvikaLogo";
 import { siteConfig, buildWhatsAppUrl } from "@/config/site";
 import { servicesData } from "@/data/services";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
@@ -24,8 +24,8 @@ export function Footer() {
 
   const waHref = buildWhatsAppUrl(
     lang === "id"
-      ? "Halo NexoraSpace, saya ingin berkonsultasi mengenai solusi digital untuk bisnis saya."
-      : "Hello NexoraSpace, I would like to discuss a digital solution for my business."
+      ? "Halo SolvikaSpace, saya ingin berkonsultasi mengenai solusi digital untuk bisnis saya."
+      : "Hello SolvikaSpace, I would like to discuss a digital solution for my business."
   );
 
   return (
@@ -35,7 +35,7 @@ export function Footer() {
           {/* Brand Column */}
           <div className="lg:col-span-4">
             <Link href="/" className="inline-block">
-              <NexoraLogo variant="dark" size="md" />
+              <SolvikaLogo variant="dark" size="md" />
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-slate-300">
               {siteConfig.taglineEn}

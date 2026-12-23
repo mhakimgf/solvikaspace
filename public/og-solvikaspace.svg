@@ -7,7 +7,6 @@
       <stop offset="1" stop-color="#0F172A" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <!-- Subtle grid -->
   <g stroke="#60A5FA" stroke-opacity="0.08" stroke-width="1">
     <line x1="0" y1="126" x2="1200" y2="126"/>
     <line x1="0" y1="252" x2="1200" y2="252"/>
@@ -19,7 +18,6 @@
     <line x1="800" y1="0" x2="800" y2="630"/>
     <line x1="1000" y1="0" x2="1000" y2="630"/>
   </g>
-  <!-- Orbital Nexus Visual Right -->
   <circle cx="940" cy="315" r="175" stroke="#60A5FA" stroke-opacity="0.22" stroke-dasharray="6 8" stroke-width="1.5"/>
   <circle cx="940" cy="315" r="120" stroke="#2563EB" stroke-opacity="0.45" stroke-width="1.5"/>
   <ellipse cx="940" cy="315" rx="220" ry="90" transform="rotate(-24 940 315)" stroke="#60A5FA" stroke-opacity="0.4" stroke-width="2"/>
@@ -30,9 +28,9 @@
   <circle cx="940" cy="315" r="6" fill="#2563EB"/>
   <!-- Brand Mark Left -->
   <rect x="96" y="136" width="56" height="56" rx="14" fill="#172554" stroke="#60A5FA" stroke-opacity="0.4"/>
-  <path d="M111 150L118 146V169L132 176L125 180L111 172V150Z" fill="#60A5FA"/>
-  <path d="M137 178L130 182V159L116 152L123 148L137 156V178Z" fill="#2563EB"/>
-  <text x="172" y="174" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.5">NexoraSpace</text>
+  <path d="M110 154L124 146L138 154L130.5 158.4L124 154.6L117.5 158.4L129 165L124 167.8L110 159.6V154Z" fill="#2563EB"/>
+  <path d="M138 174L124 182L110 174L117.5 169.6L124 173.4L130.5 169.6L119 163L124 160.2L138 168.4V174Z" fill="#60A5FA"/>
+  <text x="172" y="174" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.5">SolvikaSpace</text>
   <text x="96" y="274" fill="#60A5FA" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="600" letter-spacing="2">DIGITAL SOLUTIONS STUDIO</text>
   <text x="96" y="340" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="48" font-weight="700">Solusi Digital untuk Bisnis</text>
   <text x="96" y="402" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="48" font-weight="700">yang Terus Berkembang.</text>

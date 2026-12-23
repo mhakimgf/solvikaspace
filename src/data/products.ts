@@ -16,8 +16,8 @@ export interface ProductItem {
 
 export const productsData: ProductItem[] = [
   {
-    id: "nexora-stock",
-    name: "NexoraStock",
+    id: "solvika-stock",
+    name: "SolvikaStock",
     category: {
       id: "Inventory Management",
       en: "Inventory Management",
@@ -38,8 +38,8 @@ export const productsData: ProductItem[] = [
     accentTone: "blue",
   },
   {
-    id: "nexora-pos",
-    name: "NexoraPOS",
+    id: "solvika-pos",
+    name: "SolvikaPOS",
     category: {
       id: "Point of Sale",
       en: "Point of Sale",
@@ -60,8 +60,8 @@ export const productsData: ProductItem[] = [
     accentTone: "deep",
   },
   {
-    id: "nexora-ops",
-    name: "NexoraOps",
+    id: "solvika-ops",
+    name: "SolvikaOps",
     category: {
       id: "Business Management",
       en: "Business Management",
@@ -82,8 +82,8 @@ export const productsData: ProductItem[] = [
     accentTone: "sky",
   },
   {
-    id: "nexora-flow",
-    name: "NexoraFlow",
+    id: "solvika-flow",
+    name: "SolvikaFlow",
     category: {
       id: "Productivity & Automation",
       en: "Productivity & Automation",

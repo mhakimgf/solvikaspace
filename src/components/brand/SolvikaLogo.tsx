@@ -1,6 +1,6 @@
 import React from "react";
 
-interface NexoraLogoProps {
+interface SolvikaLogoProps {
   variant?: "light" | "dark";
   showWordmark?: boolean;
   size?: "sm" | "md" | "lg";
@@ -13,12 +13,12 @@ const SIZE_MAP = {
   lg: { icon: 42, text: "text-2xl" },
 };
 
-export function NexoraLogo({
+export function SolvikaLogo({
   variant = "light",
   showWordmark = true,
   size = "md",
   className = "",
-}: NexoraLogoProps) {
+}: SolvikaLogoProps) {
   const { icon, text } = SIZE_MAP[size];
   const isDarkSurface = variant === "dark";
 
@@ -44,27 +44,21 @@ export function NexoraLogo({
           strokeOpacity={isDarkSurface ? 0.4 : 0.25}
           strokeWidth="1.25"
         />
-        {/* Lower-left faceted modular crystal */}
+        {/* Interlocking modular crystal S-nexus geometry */}
         <path
-          d="M11 14L17 10.5V26.5L27 32L21 35.5L11 29.8V14Z"
-          fill={isDarkSurface ? "#60A5FA" : "#93C5FD"}
-          fillOpacity="0.88"
-        />
-        <path
-          d="M11 14L17 10.5L27 26.8L21 30.2L11 14Z"
+          d="M12 15.5L22 9.5L32 15.5L26.5 18.8L22 16.1L17.5 18.8L25.5 23.6L22 25.7L12 19.8V15.5Z"
           fill="#2563EB"
         />
-        {/* Upper-right faceted modular crystal */}
         <path
-          d="M33 30L27 33.5V17.5L17 12L23 8.5L33 14.2V30Z"
+          d="M32 28.5L22 34.5L12 28.5L17.5 25.2L22 27.9L26.5 25.2L18.5 20.4L22 18.3L32 24.2V28.5Z"
+          fill={isDarkSurface ? "#60A5FA" : "#1D4ED8"}
+        />
+        <path
+          d="M12 19.8L22 25.7L22 27.9L12 22V19.8Z"
           fill={isDarkSurface ? "#93C5FD" : "#60A5FA"}
-          fillOpacity="0.72"
+          fillOpacity="0.85"
         />
-        <path
-          d="M33 30L27 33.5L17 17.2L23 13.8L33 30Z"
-          fill={isDarkSurface ? "#3B82F6" : "#1D4ED8"}
-        />
-        {/* Central Nexus point */}
+        {/* Central Nexus node */}
         <circle cx="22" cy="22" r="3.2" fill="#FFFFFF" />
         <circle cx="22" cy="22" r="1.5" fill="#2563EB" />
       </svg>
@@ -74,7 +68,7 @@ export function NexoraLogo({
             isDarkSurface ? "text-white" : "text-[#0F172A]"
           }`}
         >
-          Nexora
+          Solvika
           <span className={isDarkSurface ? "text-[#60A5FA]" : "text-[#2563EB]"}>
             Space
           </span>

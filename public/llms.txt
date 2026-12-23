@@ -1,10 +1,10 @@
-# NexoraSpace
+# SolvikaSpace
 
-> Technology Partner for Business Growth. NexoraSpace is an Indonesian digital solutions studio providing end-to-end IT services—from high-converting websites and technical SEO/GEO optimization to custom information systems, web applications, process automation, and IT problem solving.
+> Technology Partner for Business Growth. SolvikaSpace is an Indonesian digital solutions studio providing end-to-end IT services—from high-converting websites and technical SEO/GEO optimization to custom information systems, web applications, process automation, and IT problem solving.
 
 ## Core Identity
 
-- **Brand:** NexoraSpace (NexoraSpace Digital Solutions Studio)
+- **Brand:** SolvikaSpace (SolvikaSpace Digital Solutions Studio)
 - **Positioning:** Your Technology Partner for Business Growth
 - **Primary Tagline:** Solusi Digital untuk Bisnis yang Terus Berkembang
 - **Philosophy:** Beyond Digital Space (Nexus · Space · Forward)
@@ -36,10 +36,10 @@
 
 ## SaaS Product Roadmap (Secondary Offering)
 
-- **NexoraStock** (In Development): Lightweight inventory & QR stock opname module for SMEs.
-- **NexoraPOS** (Coming Soon): Web-based point of sale synced with stock & daily reporting.
-- **NexoraOps** (In Development): Workspace for proposals, project tracking, and client administration.
-- **NexoraFlow** (Coming Soon): Automated workflow connector linking web leads, WhatsApp alerts, and reports.
+- **SolvikaStock** (In Development): Lightweight inventory & QR stock opname module for SMEs.
+- **SolvikaPOS** (Coming Soon): Web-based point of sale synced with stock & daily reporting.
+- **SolvikaOps** (In Development): Workspace for proposals, project tracking, and client administration.
+- **SolvikaFlow** (Coming Soon): Automated workflow connector linking web leads, WhatsApp alerts, and reports.
 
 ## Full Context
 

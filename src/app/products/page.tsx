@@ -5,7 +5,7 @@ import { JsonLd, buildBreadcrumbJsonLd } from "@/components/seo/JsonLd";
 export const metadata: Metadata = {
   title: "Produk Digital & Roadmap SaaS",
   description:
-    "Inisiatif produk SaaS NexoraSpace untuk UMKM dan bisnis berkembang: NexoraStock, NexoraPOS, NexoraOps, dan NexoraFlow.",
+    "Inisiatif produk SaaS SolvikaSpace untuk UMKM dan bisnis berkembang: SolvikaStock, SolvikaPOS, SolvikaOps, dan SolvikaFlow.",
   alternates: {
     canonical: "/products/",
   },

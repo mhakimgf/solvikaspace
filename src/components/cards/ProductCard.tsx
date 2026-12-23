@@ -8,10 +8,10 @@ import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { translations } from "@/data/translations";
 
 const PRODUCT_ICONS: Record<string, React.ComponentType<{ className?: string }>> = {
-  "nexora-stock": Boxes,
-  "nexora-pos": Receipt,
-  "nexora-ops": ClipboardCheck,
-  "nexora-flow": Zap,
+  "solvika-stock": Boxes,
+  "solvika-pos": Receipt,
+  "solvika-ops": ClipboardCheck,
+  "solvika-flow": Zap,
 };
 
 interface ProductCardProps {

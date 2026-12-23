@@ -26,7 +26,7 @@ export function buildOrganizationJsonLd() {
     url: siteConfig.url,
     logo: `${siteConfig.url}/icon.svg`,
     description:
-      "NexoraSpace is an Indonesian digital solutions studio providing Website Development, Information Systems, Custom Software, Technical SEO & GEO Optimization, IT Consulting, and End-to-End IT Problem Solving.",
+      "SolvikaSpace is an Indonesian digital solutions studio providing Website Development, Information Systems, Custom Software, Technical SEO & GEO Optimization, IT Consulting, and End-to-End IT Problem Solving.",
     slogan: siteConfig.taglineEn,
     email: siteConfig.contact.email,
     telephone: `+${siteConfig.contact.whatsappNumber}`,

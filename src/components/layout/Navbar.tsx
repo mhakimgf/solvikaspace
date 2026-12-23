@@ -4,7 +4,7 @@ import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X, ArrowUpRight } from "lucide-react";
-import { NexoraLogo } from "@/components/brand/NexoraLogo";
+import { SolvikaLogo } from "@/components/brand/SolvikaLogo";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { translations } from "@/data/translations";
 
@@ -63,9 +63,9 @@ export function Navbar() {
         <Link
           href="/"
           className="rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#2563EB]"
-          aria-label="NexoraSpace Home"
+          aria-label="SolvikaSpace Home"
         >
-          <NexoraLogo variant="light" size="md" />
+          <SolvikaLogo variant="light" size="md" />
         </Link>
 
         {/* Center/Right: Desktop Navigation */}

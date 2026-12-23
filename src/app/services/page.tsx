@@ -5,7 +5,7 @@ import { JsonLd, buildBreadcrumbJsonLd } from "@/components/seo/JsonLd";
 export const metadata: Metadata = {
   title: "Layanan IT & Solusi Digital",
   description:
-    "Layanan lengkap NexoraSpace: Website Development, Information System, Custom Software, Optimasi SEO & GEO, IT Consulting, dan IT Problem Solving hingga tuntas.",
+    "Layanan lengkap SolvikaSpace: Website Development, Information System, Custom Software, Optimasi SEO & GEO, IT Consulting, dan IT Problem Solving hingga tuntas.",
   alternates: {
     canonical: "/services/",
   },

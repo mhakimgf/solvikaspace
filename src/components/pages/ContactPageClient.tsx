@@ -14,8 +14,8 @@ export function ContactPageClient() {
 
   const directWaUrl = buildWhatsAppUrl(
     lang === "id"
-      ? "Halo NexoraSpace, saya ingin berkonsultasi mengenai kebutuhan digital bisnis saya."
-      : "Hello NexoraSpace, I would like to consult regarding digital solutions for my business."
+      ? "Halo SolvikaSpace, saya ingin berkonsultasi mengenai kebutuhan digital bisnis saya."
+      : "Hello SolvikaSpace, I would like to consult regarding digital solutions for my business."
   );
 
   return (

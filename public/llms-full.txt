@@ -1,10 +1,10 @@
-# NexoraSpace — Complete Service, Portfolio & Technical Reference
+# SolvikaSpace — Complete Service, Portfolio & Technical Reference
 
-> NexoraSpace ("Solusi Digital untuk Bisnis yang Terus Berkembang" / "Your Technology Partner for Business Growth") is a Digital Solutions Studio serving SMEs (UMKM), entrepreneurs, and growing enterprises across Indonesia.
+> SolvikaSpace ("Solusi Digital untuk Bisnis yang Terus Berkembang" / "Your Technology Partner for Business Growth") is a Digital Solutions Studio serving SMEs (UMKM), entrepreneurs, and growing enterprises across Indonesia.
 
 ## 1. Mission & Problem-Solving Approach
 
-NexoraSpace bridges the gap between business operations and modern technology. Rather than acting only as a template vendor, NexoraSpace diagnoses root operational or technical issues and delivers complete, maintainable solutions—from front-facing websites and search visibility (SEO & GEO) to internal information systems and server infrastructure.
+SolvikaSpace bridges the gap between business operations and modern technology. Rather than acting only as a template vendor, SolvikaSpace diagnoses root operational or technical issues and delivers complete, maintainable solutions—from front-facing websites and search visibility (SEO & GEO) to internal information systems and server infrastructure.
 
 ### Workflow: Discover → Plan → Develop → Deliver
 1. **Discover:** Understand business challenges, operational workflows, current bottlenecks, and goals.

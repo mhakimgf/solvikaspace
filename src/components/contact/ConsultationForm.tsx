@@ -30,8 +30,8 @@ export function ConsultationForm({ initialService }: ConsultationFormProps) {
   const buildSummaryText = () => {
     const lines = [
       lang === "id"
-        ? "Halo NexoraSpace, saya ingin berkonsultasi mengenai proyek berikut:"
-        : "Hello NexoraSpace, I would like to discuss the following project:",
+        ? "Halo SolvikaSpace, saya ingin berkonsultasi mengenai proyek berikut:"
+        : "Hello SolvikaSpace, I would like to discuss the following project:",
       "",
       `- ${lang === "id" ? "Nama" : "Name"}: ${name.trim()}`,
       business.trim()
@@ -67,7 +67,7 @@ export function ConsultationForm({ initialService }: ConsultationFormProps) {
     if (!validate()) return;
     const summary = buildSummaryText();
     setSubmittedSummary(summary);
-    const subject = `[NexoraSpace Consultation] ${service} — ${name.trim()}`;
+    const subject = `[SolvikaSpace Consultation] ${service} — ${name.trim()}`;
     window.location.href = buildMailtoUrl(subject, summary);
   };
 

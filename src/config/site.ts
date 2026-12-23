@@ -1,11 +1,11 @@
 export const siteConfig = {
-  name: "NexoraSpace",
-  legalName: "NexoraSpace Digital Solutions Studio",
+  name: "SolvikaSpace",
+  legalName: "SolvikaSpace Digital Solutions Studio",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://nexoraspace.my.id",
   taglineEn: "Your Technology Partner for Business Growth.",
   taglineId: "Solusi Digital untuk Bisnis yang Terus Berkembang.",
   brandConcept: "Beyond Digital Space",
-  finalMessage: "NexoraSpace — Connecting Business with Better Technology.",
+  finalMessage: "SolvikaSpace — Connecting Business with Better Technology.",
   contact: {
     whatsappNumber: "628112340504",
     whatsappDisplay: "0811-2340-504",
@@ -18,17 +18,17 @@ export const siteConfig = {
     socials: {
       instagram: {
         label: "Instagram",
-        handle: "@nexoraspace.id (Segera Hadir)",
+        handle: "@solvikaspace (Segera Hadir)",
         url: null as string | null,
       },
       tiktok: {
         label: "TikTok",
-        handle: "@nexoraspace.id (Segera Hadir)",
+        handle: "@solvikaspace (Segera Hadir)",
         url: null as string | null,
       },
     },
   },
-  copyright: "© 2026 NexoraSpace. All rights reserved.",
+  copyright: "© 2026 SolvikaSpace. All rights reserved.",
 } as const;
 
 export function buildWhatsAppUrl(message: string): string {

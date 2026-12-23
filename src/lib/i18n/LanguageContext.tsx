@@ -10,7 +10,7 @@ interface LanguageContextValue {
   toggleLang: () => void;
 }
 
-const STORAGE_KEY = "nexoraspace_lang";
+const STORAGE_KEY = "solvikaspace_lang";
 
 const LanguageContext = createContext<LanguageContextValue>({
   lang: "id",

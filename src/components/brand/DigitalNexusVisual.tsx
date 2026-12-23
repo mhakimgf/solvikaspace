@@ -49,7 +49,7 @@ export function DigitalNexusVisual({
             fill="none"
             xmlns="http://www.w3.org/2000/svg"
             role="img"
-            aria-label="NexoraSpace Digital Nexus architectural illustration"
+            aria-label="SolvikaSpace Digital Nexus architectural illustration"
           >
             <defs>
               <linearGradient id="prismTop" x1="270" y1="22" x2="402" y2="148" gradientUnits="userSpaceOnUse">

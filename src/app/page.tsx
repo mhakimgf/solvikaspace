@@ -12,7 +12,7 @@ import { JsonLd, buildFaqJsonLd } from "@/components/seo/JsonLd";
 import { homepageFaqs } from "@/data/faq";
 
 export const metadata: Metadata = {
-  title: "NexoraSpace — Solusi Digital untuk Bisnis yang Terus Berkembang",
+  title: "SolvikaSpace — Solusi Digital untuk Bisnis yang Terus Berkembang",
   description:
     "Partner teknologi untuk pembuatan website, sistem informasi, custom software, optimasi SEO & GEO (AI search), dan penyelesaian masalah IT bisnis hingga tuntas.",
   alternates: {
