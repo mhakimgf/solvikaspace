@@ -36,6 +36,6 @@ export const designTokens = {
   spacing: {
     sectionY: "py-20 lg:py-28",
     sectionCompactY: "py-14 lg:py-20",
-    containerX: "mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8",
+    containerX: "mx-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-8",
   },
 } as const;

@@ -92,7 +92,7 @@ export function ServicesIndexClient() {
     <>
       <section className="relative overflow-hidden border-b border-[#E2E8F0] bg-[#F8FAFC] py-16 lg:py-20">
         <NexusBackdrop variant="light" />
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="relative mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
           <p className="text-xs font-semibold tracking-[0.14em] text-[#2563EB] uppercase">
             {copy.eyebrow}
           </p>
@@ -106,7 +106,7 @@ export function ServicesIndexClient() {
       </section>
 
       <section className="bg-white py-16 lg:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {servicesData.map((srv) => (
               <ServiceCard key={srv.slug} service={srv} />

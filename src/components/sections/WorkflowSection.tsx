@@ -15,7 +15,7 @@ export function WorkflowSection() {
       id="workflow"
       className="border-t border-[#E2E8F0] bg-[#F8FAFC] py-20 lg:py-24"
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow={t.eyebrow}
           title={t.headline}

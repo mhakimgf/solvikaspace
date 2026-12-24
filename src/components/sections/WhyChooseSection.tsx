@@ -19,7 +19,7 @@ export function WhyChooseSection() {
     >
       <NexusBackdrop variant="light" />
 
-      <div className="relative mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
+      <div className="relative mx-auto grid max-w-[1440px] grid-cols-1 items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
         {/* Left: Editorial Copy & 5 Key Points */}
         <div className="lg:col-span-7">
           <FadeIn>

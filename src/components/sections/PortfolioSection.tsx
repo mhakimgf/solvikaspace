@@ -19,7 +19,7 @@ export function PortfolioSection() {
 
   return (
     <section id="portfolio" className="bg-[#F8FAFC] py-20 lg:py-24">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <SectionHeading
             eyebrow={t.eyebrow}

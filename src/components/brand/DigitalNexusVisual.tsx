@@ -29,7 +29,7 @@ export function DigitalNexusVisual({}: DigitalNexusVisualProps) {
       : "Interactive 3D · Drag to orbit";
 
   return (
-    <div className="relative mx-auto w-full max-w-[560px] select-none">
+    <div className="relative mx-auto w-full max-w-[640px] select-none">
       {/* Subtle Clarity Blue radial aura behind 3D sculpture */}
       <div
         className="pointer-events-none absolute inset-4 rounded-full opacity-75 blur-3xl"
@@ -41,7 +41,7 @@ export function DigitalNexusVisual({}: DigitalNexusVisualProps) {
       />
 
       {/* Frameless 3D Stage */}
-      <div className="relative h-[360px] w-full sm:h-[420px] lg:h-[460px]">
+      <div className="relative h-[360px] w-full sm:h-[430px] lg:h-[490px]">
         {/* Static SVG placeholder / fallback (zero CLS until WebGL first frame renders) */}
         <div
           className={`absolute inset-0 flex items-center justify-center transition-opacity duration-500 ${

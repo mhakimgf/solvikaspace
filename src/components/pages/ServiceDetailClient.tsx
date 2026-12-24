@@ -58,7 +58,7 @@ export function ServiceDetailClient({ service }: ServiceDetailClientProps) {
     <>
       <section className="relative overflow-hidden border-b border-[#E2E8F0] bg-[#F8FAFC] py-14 lg:py-20">
         <NexusBackdrop variant="light" />
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="relative mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
           <Link
             href="/services/"
             className="inline-flex items-center gap-1.5 text-sm font-medium text-[#2563EB] hover:text-[#1D4ED8]"
@@ -98,7 +98,7 @@ export function ServiceDetailClient({ service }: ServiceDetailClientProps) {
       </section>
 
       <section className="bg-white py-16 lg:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
           {/* Core highlights */}
           <div className="rounded-2xl border border-[#DBEAFE] bg-[#EFF6FF]/60 p-6 sm:p-8">
             <h2 className="flex items-center gap-2 font-heading text-xl font-semibold text-[#0F172A]">

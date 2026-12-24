@@ -58,7 +58,7 @@ export function Navbar() {
           : "border-b border-transparent bg-[#F8FAFC]/90 backdrop-blur-sm"
       }`}
     >
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:h-[72px] lg:px-8">
+      <div className="mx-auto flex h-16 max-w-[1440px] items-center justify-between px-4 sm:px-6 lg:h-[72px] lg:px-8">
         {/* Left: Brand Logo */}
         <Link
           href="/"

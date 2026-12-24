@@ -22,7 +22,7 @@ export function ContactPageClient() {
     <>
       <section className="relative overflow-hidden border-b border-[#E2E8F0] bg-[#F8FAFC] py-14 lg:py-20">
         <NexusBackdrop variant="light" />
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="relative mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
           <p className="text-xs font-semibold tracking-[0.14em] text-[#2563EB] uppercase">
             {t.eyebrow}
           </p>
@@ -36,7 +36,7 @@ export function ContactPageClient() {
       </section>
 
       <section className="bg-white py-14 lg:py-20">
-        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
+        <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-7">
             <ConsultationForm />
           </div>

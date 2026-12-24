@@ -117,7 +117,7 @@ export function DigitalNexusCanvas({
 
       const scene = new THREE.Scene();
       const camera = new THREE.PerspectiveCamera(40, width / height, 0.1, 50);
-      camera.position.set(0, 0.1, 5.0);
+      camera.position.set(0, 0, 5.75);
 
       const ambientLight = new THREE.AmbientLight(0xe0f2fe, 1.4);
       scene.add(ambientLight);

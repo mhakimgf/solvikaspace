@@ -21,7 +21,7 @@ export function ProductsPageClient() {
     <>
       <section className="relative overflow-hidden border-b border-[#E2E8F0] bg-[#F8FAFC] py-16 lg:py-20">
         <NexusBackdrop variant="light" />
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="relative mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
           <p className="text-xs font-semibold tracking-[0.14em] text-[#2563EB] uppercase">
             {t.eyebrow}
           </p>
@@ -35,7 +35,7 @@ export function ProductsPageClient() {
       </section>
 
       <section className="bg-white py-16 lg:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
           <div className="mb-10 rounded-xl border border-[#DBEAFE] bg-[#EFF6FF]/60 p-4 text-sm leading-relaxed text-[#1E293B]">
             {note}
           </div>

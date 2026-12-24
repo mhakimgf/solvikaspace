@@ -14,7 +14,7 @@ export function ValuePropSection() {
 
   return (
     <section className="border-b border-[#E2E8F0] bg-white py-14 lg:py-16">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
         <FadeIn>
           <div className="max-w-2xl">
             <p className="text-xs font-semibold tracking-[0.14em] text-[#2563EB] uppercase">

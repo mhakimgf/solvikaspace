@@ -13,18 +13,18 @@ export function HeroSection() {
   const t = translations[lang].hero;
 
   return (
-    <section className="relative overflow-hidden border-b border-[#E2E8F0] bg-[#F8FAFC] py-14 sm:py-20 lg:py-24">
+    <section className="relative overflow-hidden border-b border-[#E2E8F0] bg-[#F8FAFC] pt-8 pb-12 sm:pt-10 sm:pb-14 lg:pt-8 lg:pb-14">
       {/* Subtle architectural grid background */}
       <div
         className="nexus-grid-bg pointer-events-none absolute inset-0 opacity-65"
         aria-hidden="true"
       />
       <div
-        className="pointer-events-none absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-white/70 to-transparent"
+        className="pointer-events-none absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-white/70 to-transparent"
         aria-hidden="true"
       />
 
-      <div className="relative mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:gap-10 lg:px-8">
+      <div className="relative mx-auto grid max-w-[1440px] grid-cols-1 items-center gap-8 px-4 sm:px-6 lg:grid-cols-12 lg:gap-12 lg:px-8">
         {/* Left Column */}
         <div className="lg:col-span-6">
           <FadeIn>
@@ -35,19 +35,19 @@ export function HeroSection() {
           </FadeIn>
 
           <FadeIn delay={0.05}>
-            <h1 className="mt-5 font-heading text-4xl font-bold tracking-tight text-[#0F172A] sm:text-5xl lg:text-[56px] lg:leading-[1.09]">
+            <h1 className="mt-4 font-heading text-4xl font-bold tracking-tight text-[#0F172A] sm:text-5xl lg:text-[58px] lg:leading-[1.08]">
               {t.headline}
             </h1>
           </FadeIn>
 
           <FadeIn delay={0.1}>
-            <p className="mt-5 max-w-xl text-base leading-relaxed text-[#475569] sm:text-lg">
+            <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#475569] sm:text-lg">
               {t.description}
             </p>
           </FadeIn>
 
           <FadeIn delay={0.15}>
-            <div className="mt-8 flex flex-wrap items-center gap-3.5">
+            <div className="mt-7 flex flex-wrap items-center gap-3.5">
               <Link
                 href="/contact/"
                 className="inline-flex items-center gap-2 rounded-xl bg-[#2563EB] px-6 py-3.5 text-sm font-semibold text-white shadow-[0_6px_18px_rgba(37,99,235,0.24)] transition-all hover:-translate-y-0.5 hover:bg-[#1D4ED8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2563EB] sm:text-base"
@@ -66,7 +66,7 @@ export function HeroSection() {
           </FadeIn>
 
           <FadeIn delay={0.2}>
-            <ul className="mt-8 flex flex-wrap gap-x-5 gap-y-2.5 border-t border-[#E2E8F0] pt-6 text-xs font-medium text-[#475569] sm:text-sm">
+            <ul className="mt-7 flex flex-wrap gap-x-5 gap-y-2.5 border-t border-[#E2E8F0] pt-5 text-xs font-medium text-[#475569] sm:text-sm">
               {t.badges.map((badge) => (
                 <li key={badge} className="inline-flex items-center gap-1.5">
                   <Check className="h-4 w-4 text-[#2563EB]" />
@@ -80,10 +80,7 @@ export function HeroSection() {
         {/* Right Column: Digital Nexus Key Visual */}
         <div className="lg:col-span-6">
           <FadeIn delay={0.12}>
-            <DigitalNexusVisual
-              previewLabel={t.previewLabel}
-              previewTitle={t.previewTitle}
-            />
+            <DigitalNexusVisual />
           </FadeIn>
         </div>
       </div>
